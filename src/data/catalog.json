@@ -1,0 +1,2432 @@
+{
+  "schemaVersion": "2026-12-06.1",
+  "updatedAt": "2026-12-16",
+  "source": "https://gamehostchart.com",
+  "hosts": [
+    {
+      "slug": "apex-hosting",
+      "name": "Apex Hosting",
+      "shortName": "Apex",
+      "billingModel": "ram",
+      "billingModelLabel": "RAM-Based (Unlimited Slots)",
+      "referencePricePerGbUsd": 3.75,
+      "slotPriceUsd": null,
+      "minRamGb": 2,
+      "maxRamGb": 32,
+      "ramTiers": [
+        {
+          "ramGb": 2,
+          "monthlyUsd": 9.99,
+          "firstMonthPromoUsd": 7.49
+        },
+        {
+          "ramGb": 4,
+          "monthlyUsd": 19.99,
+          "firstMonthPromoUsd": 14.99
+        },
+        {
+          "ramGb": 6,
+          "monthlyUsd": 29.99,
+          "firstMonthPromoUsd": 22.49
+        },
+        {
+          "ramGb": 8,
+          "monthlyUsd": 39.99,
+          "firstMonthPromoUsd": 29.99
+        },
+        {
+          "ramGb": 10,
+          "monthlyUsd": 49.99,
+          "firstMonthPromoUsd": 37.49
+        },
+        {
+          "ramGb": 12,
+          "monthlyUsd": 54.99,
+          "firstMonthPromoUsd": 41.24
+        },
+        {
+          "ramGb": 16,
+          "monthlyUsd": 59.99,
+          "firstMonthPromoUsd": 44.99
+        },
+        {
+          "ramGb": 32,
+          "monthlyUsd": 119.99,
+          "firstMonthPromoUsd": 89.99
+        }
+      ],
+      "quarterlyDiscountPct": 10,
+      "annualDiscountPct": 15,
+      "cpuSpec": "AMD Ryzen 9 5900X / 7950X (up to 5.0+ GHz on EX Series)",
+      "cpuClockScore": 9.2,
+      "nvmeStorage": "NVMe SSD (unmetered fair-use)",
+      "ddosProtection": "Included (multi-Tbps automated L3/L4/L7 mitigation)",
+      "regions": {
+        "na": [
+          "US East (Virginia, Miami)",
+          "US Central (Dallas)",
+          "US West (Oregon, Los Angeles)",
+          "Canada (Montreal)"
+        ],
+        "eu": [
+          "United Kingdom (London)",
+          "Germany (Frankfurt)",
+          "France (Gravelines)",
+          "Poland (Warsaw)"
+        ],
+        "apac": [
+          "Singapore",
+          "Australia (Sydney)",
+          "Japan (Tokyo)"
+        ]
+      },
+      "nodeCount": 16,
+      "modInstaller": true,
+      "modInstallerNote": "One-click installer for 200+ modpacks (CurseForge, Modrinth, FTB, Steam Workshop)",
+      "controlPanel": "Customized Multicraft / Pterodactyl",
+      "dedicatedIpMonthlyUsd": 3.95,
+      "backupsNote": "Automated daily offsite backups included",
+      "refundPolicy": "7-day money-back guarantee",
+      "supportChannel": "24/7 live chat & ticket support",
+      "officialUrl": "https://apexminecrafthosting.com/",
+      "tagline": "Polished beginner-friendly control panel with 24/7 live chat and 16+ global nodes.",
+      "bestFor": "First-time admins and modded Minecraft/Palworld groups who prioritize 24/7 chat support over lowest $/GB.",
+      "pros": [
+        "Fast 24/7 live chat support and guided modpack onboarding",
+        "16+ global datacenters across North America, Europe, and Asia-Pacific",
+        "Automated daily backups and subdomain included on all plans",
+        "Optional EX Series Ryzen 9 7950X hardware for heavy chunk generation"
+      ],
+      "cons": [
+        "Renewal rates ($3.75–$5.00/GB) run 25% higher after the 25% first-month promo",
+        "Dedicated IPv4 costs an extra $3.95/mo",
+        "Significantly pricier per GB than Hostinger, SparkedHost, or GravelHost"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "shockbyte",
+      "name": "Shockbyte",
+      "shortName": "Shockbyte",
+      "billingModel": "ram",
+      "billingModelLabel": "RAM-Based (Unlimited Slots on Minecraft)",
+      "referencePricePerGbUsd": 2.5,
+      "slotPriceUsd": null,
+      "minRamGb": 2,
+      "maxRamGb": 32,
+      "ramTiers": [
+        {
+          "ramGb": 2,
+          "monthlyUsd": 5,
+          "firstMonthPromoUsd": 5
+        },
+        {
+          "ramGb": 4,
+          "monthlyUsd": 10,
+          "firstMonthPromoUsd": 10
+        },
+        {
+          "ramGb": 6,
+          "monthlyUsd": 15,
+          "firstMonthPromoUsd": 15
+        },
+        {
+          "ramGb": 8,
+          "monthlyUsd": 20,
+          "firstMonthPromoUsd": 20
+        },
+        {
+          "ramGb": 12,
+          "monthlyUsd": 30,
+          "firstMonthPromoUsd": 30
+        },
+        {
+          "ramGb": 16,
+          "monthlyUsd": 40,
+          "firstMonthPromoUsd": 40
+        },
+        {
+          "ramGb": 32,
+          "monthlyUsd": 80,
+          "firstMonthPromoUsd": 80
+        }
+      ],
+      "quarterlyDiscountPct": 8,
+      "annualDiscountPct": 17,
+      "cpuSpec": "Intel Xeon E-2236 / AMD Ryzen 7 (3.8–4.7 GHz)",
+      "cpuClockScore": 7.9,
+      "nvmeStorage": "NVMe SSD (unmetered fair-use)",
+      "ddosProtection": "Included (always-on L3/L4 protection + 100% network uptime SLA)",
+      "regions": {
+        "na": [
+          "US East (Virginia)",
+          "US West (Los Angeles)",
+          "Canada (Montreal)"
+        ],
+        "eu": [
+          "United Kingdom (London)",
+          "Germany (Frankfurt)",
+          "France (Strasbourg)",
+          "Poland (Warsaw)"
+        ],
+        "apac": [
+          "Singapore",
+          "Australia (Sydney)"
+        ]
+      },
+      "nodeCount": 10,
+      "modInstaller": true,
+      "modInstallerNote": "One-click CurseForge, Modrinth, FTB, Paper/Spigot, and Steam Workshop templates",
+      "controlPanel": "Custom Shockbyte Control Panel",
+      "dedicatedIpMonthlyUsd": 5,
+      "backupsNote": "Automated backups available via panel scheduler",
+      "refundPolicy": "72-hour refund window",
+      "supportChannel": "Ticket system & Discord community",
+      "officialUrl": "https://shockbyte.com/",
+      "tagline": "Flat $2.50/GB baseline pricing across Minecraft and 50+ survival titles.",
+      "bestFor": "Predictable mid-budget vanilla and light-modded servers without renewal rate spikes.",
+      "pros": [
+        "Simple $2.50/GB linear rate structure with no steep first-month renewal cliff",
+        "Wide catalog covering Minecraft, Palworld, Valheim, Rust, Satisfactory, and Terraria",
+        "Consistent NA, EU, and APAC (Singapore/Sydney) regional presence",
+        "Free subdomain and full SFTP access included"
+      ],
+      "cons": [
+        "Ticket support response times can lag during major game launch surges",
+        "Dedicated IP add-on is $5.00/mo on lower tiers",
+        "Standard nodes trail top Ryzen 9 7950X hosts in single-thread tick speed"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "bisecthosting",
+      "name": "BisectHosting",
+      "shortName": "Bisect",
+      "billingModel": "ram",
+      "billingModelLabel": "RAM-Based (Unified Tier)",
+      "referencePricePerGbUsd": 2.99,
+      "slotPriceUsd": null,
+      "minRamGb": 2,
+      "maxRamGb": 32,
+      "ramTiers": [
+        {
+          "ramGb": 2,
+          "monthlyUsd": 5.98,
+          "firstMonthPromoUsd": 4.49
+        },
+        {
+          "ramGb": 4,
+          "monthlyUsd": 11.99,
+          "firstMonthPromoUsd": 8.99
+        },
+        {
+          "ramGb": 6,
+          "monthlyUsd": 17.94,
+          "firstMonthPromoUsd": 13.46
+        },
+        {
+          "ramGb": 8,
+          "monthlyUsd": 23.92,
+          "firstMonthPromoUsd": 17.94
+        },
+        {
+          "ramGb": 12,
+          "monthlyUsd": 35.88,
+          "firstMonthPromoUsd": 26.91
+        },
+        {
+          "ramGb": 16,
+          "monthlyUsd": 47.84,
+          "firstMonthPromoUsd": 35.88
+        },
+        {
+          "ramGb": 32,
+          "monthlyUsd": 95.68,
+          "firstMonthPromoUsd": 71.76
+        }
+      ],
+      "quarterlyDiscountPct": 10,
+      "annualDiscountPct": 20,
+      "cpuSpec": "AMD Ryzen 9 / Intel Xeon Enterprise (4.2–5.0 GHz)",
+      "cpuClockScore": 8.9,
+      "nvmeStorage": "NVMe SSD (unmetered fair-use)",
+      "ddosProtection": "Included (always-on multi-layer game DDoS filtering)",
+      "regions": {
+        "na": [
+          "US East (New York, Miami, Atlanta)",
+          "US Central (Dallas, Chicago)",
+          "US West (Los Angeles, Seattle)",
+          "Canada (Montreal)"
+        ],
+        "eu": [
+          "United Kingdom (London)",
+          "Germany (Frankfurt)",
+          "Netherlands (Amsterdam)",
+          "France (Paris)",
+          "Poland (Warsaw)"
+        ],
+        "apac": [
+          "Singapore",
+          "Australia (Sydney)",
+          "Japan (Tokyo)"
+        ]
+      },
+      "nodeCount": 20,
+      "modInstaller": true,
+      "modInstallerNote": "One-click installer for 2,000+ modpacks with automated version updates",
+      "controlPanel": "Custom Starbase Panel",
+      "dedicatedIpMonthlyUsd": 3.99,
+      "backupsNote": "7-day rolling daily backups included on standard game plans",
+      "refundPolicy": "72-hour refund window",
+      "supportChannel": "24/7 ticket support (average under 15-minute response)",
+      "officialUrl": "https://www.bisecthosting.com/",
+      "tagline": "Modpack specialist with 2,000+ one-click packs, 20 global nodes, and free 7-day backups.",
+      "bestFor": "Heavily modded Minecraft (ATM, RLCraft, Pixelmon), Valheim, Palworld, and multi-region friend groups.",
+      "pros": [
+        "Largest curated modpack library (2,000+ packs) with automatic update helpers",
+        "20 global server locations covering NA, EU, APAC, and South America",
+        "7-day automated backups included without extra backup fees",
+        "Consistently fast 24/7 ticket response times from technical staff"
+      ],
+      "cons": [
+        "Per-GB cost ($2.99/GB unified tier) is higher than budget Ryzen hosts ($1.50–$2.00/GB)",
+        "Dedicated IP requires Premium upgrade or $3.99/mo add-on",
+        "Instance switching across games requires a support ticket on some plans"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "hostinger-game-panel",
+      "name": "Hostinger Game Panel",
+      "shortName": "Hostinger",
+      "billingModel": "ram",
+      "billingModelLabel": "Dedicated KVM VPS RAM + AMP Game Panel",
+      "referencePricePerGbUsd": 1.87,
+      "slotPriceUsd": null,
+      "minRamGb": 4,
+      "maxRamGb": 32,
+      "ramTiers": [
+        {
+          "ramGb": 4,
+          "monthlyUsd": 11.99,
+          "firstMonthPromoUsd": 5.99
+        },
+        {
+          "ramGb": 8,
+          "monthlyUsd": 16.99,
+          "firstMonthPromoUsd": 8.99
+        },
+        {
+          "ramGb": 16,
+          "monthlyUsd": 29.99,
+          "firstMonthPromoUsd": 14.99
+        },
+        {
+          "ramGb": 32,
+          "monthlyUsd": 54.99,
+          "firstMonthPromoUsd": 27.99
+        }
+      ],
+      "quarterlyDiscountPct": 12,
+      "annualDiscountPct": 35,
+      "cpuSpec": "AMD EPYC KVM vCPU (2–8 vCPU dedicated allocation)",
+      "cpuClockScore": 8.3,
+      "nvmeStorage": "50 GB to 400 GB dedicated NVMe SSD",
+      "ddosProtection": "Included (Wanguard automated DDoS mitigation)",
+      "regions": {
+        "na": [
+          "US East (Boston, Asheville)",
+          "US West (Phoenix)"
+        ],
+        "eu": [
+          "Germany (Frankfurt)",
+          "France (Paris)",
+          "United Kingdom (London)",
+          "Lithuania (Vilnius)"
+        ],
+        "apac": [
+          "India (Mumbai)",
+          "Malaysia (Kuala Lumpur)",
+          "Indonesia (Jakarta)"
+        ]
+      },
+      "nodeCount": 10,
+      "modInstaller": true,
+      "modInstallerNote": "CubeCoders AMP Panel with 100+ game templates, mod support, and full root SSH access",
+      "controlPanel": "Hostinger Game Panel (AMP)",
+      "dedicatedIpMonthlyUsd": 0,
+      "backupsNote": "Automated weekly snapshots included; daily backups paid add-on",
+      "refundPolicy": "30-day money-back guarantee",
+      "supportChannel": "24/7 live chat + Kodee AI assistant (unmanaged VPS scope)",
+      "officialUrl": "https://www.hostinger.com/vps/game-hosting",
+      "tagline": "Dedicated KVM VPS resources with pre-installed AMP panel and free IPv4 at ~$1.87/GB renewal.",
+      "bestFor": "High-RAM survival games (Palworld, Enshrouded, Satisfactory, Valheim) where 16–32 GB on managed hosts gets expensive.",
+      "pros": [
+        "Unbeatable 16 GB ($29.99/mo renewal; $14.99/mo intro) and 32 GB RAM value",
+        "Free dedicated IPv4 address and full root SSH access included",
+        "Run multiple game instances simultaneously inside one KVM VPS via AMP",
+        "30-day money-back guarantee — longest refund window in the matrix"
+      ],
+      "cons": [
+        "Introductory promo prices require 12–24 month prepayment and roughly double at renewal",
+        "Unmanaged VPS support does not troubleshoot game mods or broken plugins",
+        "EPYC vCPU clock speed trails bare-metal Ryzen 9 7950X on extreme single-thread worlds"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "nitrado",
+      "name": "Nitrado",
+      "shortName": "Nitrado",
+      "billingModel": "slot",
+      "billingModelLabel": "Slot-Based (Game Switching Included)",
+      "referencePricePerGbUsd": 2.95,
+      "slotPriceUsd": 1.15,
+      "minRamGb": 4,
+      "maxRamGb": 32,
+      "ramTiers": [
+        {
+          "ramGb": 4,
+          "monthlyUsd": 11.99,
+          "firstMonthPromoUsd": 11.99
+        },
+        {
+          "ramGb": 8,
+          "monthlyUsd": 22.99,
+          "firstMonthPromoUsd": 22.99
+        },
+        {
+          "ramGb": 12,
+          "monthlyUsd": 33.99,
+          "firstMonthPromoUsd": 33.99
+        },
+        {
+          "ramGb": 16,
+          "monthlyUsd": 45.99,
+          "firstMonthPromoUsd": 45.99
+        },
+        {
+          "ramGb": 32,
+          "monthlyUsd": 89.99,
+          "firstMonthPromoUsd": 89.99
+        }
+      ],
+      "quarterlyDiscountPct": 10,
+      "annualDiscountPct": 20,
+      "cpuSpec": "Intel Xeon / AMD EPYC Enterprise Cluster",
+      "cpuClockScore": 8.1,
+      "nvmeStorage": "NVMe SSD",
+      "ddosProtection": "Included (SteelShield™ game-aware DDoS protection)",
+      "regions": {
+        "na": [
+          "US East (New York, Miami)",
+          "US West (Los Angeles)"
+        ],
+        "eu": [
+          "Germany (Frankfurt)",
+          "United Kingdom (London)"
+        ],
+        "apac": [
+          "Singapore",
+          "Australia (Sydney)",
+          "Japan (Tokyo)"
+        ]
+      },
+      "nodeCount": 8,
+      "modInstaller": true,
+      "modInstallerNote": "CurseForge crossplay mod integration, Steam Workshop, and official console support",
+      "controlPanel": "Nitrado Web Interface + Mobile App",
+      "dedicatedIpMonthlyUsd": 0,
+      "backupsNote": "Automated daily world backups included",
+      "refundPolicy": "14-day statutory withdrawal (unused/pro-rated rules apply)",
+      "supportChannel": "24/7 ticket & phone callback support",
+      "officialUrl": "https://server.nitrado.net/",
+      "tagline": "Exclusive official ARK: Survival Ascended crossplay partner with slot-based game switching.",
+      "bestFor": "ARK: Survival Ascended, DayZ, Conan Exiles, and Xbox/PlayStation crossplay communities.",
+      "pros": [
+        "Exclusive official commercial host for ARK: Survival Ascended crossplay",
+        "SteelShield™ game-specific DDoS mitigation built for UDP survival titles",
+        "Switch between 100+ supported games anytime on the same prepaid runtime",
+        "Strong console (Xbox & PS5) server support where RAM hosts cannot run"
+      ],
+      "cons": [
+        "Slot-based pricing scales steeply for 20–64 player communities vs. RAM-billed hosts",
+        "Less visibility into exact allocated RAM GB and CPU thread pinning",
+        "Minimum slot counts (e.g. 20 slots on ARK: SA) raise the entry price floor"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "gportal",
+      "name": "GPORTAL",
+      "shortName": "GPORTAL",
+      "billingModel": "slot",
+      "billingModelLabel": "Slot-Based (Gamecloud Multi-Game)",
+      "referencePricePerGbUsd": 2.7,
+      "slotPriceUsd": 1.05,
+      "minRamGb": 4,
+      "maxRamGb": 32,
+      "ramTiers": [
+        {
+          "ramGb": 4,
+          "monthlyUsd": 10.99,
+          "firstMonthPromoUsd": 10.99
+        },
+        {
+          "ramGb": 8,
+          "monthlyUsd": 21.49,
+          "firstMonthPromoUsd": 21.49
+        },
+        {
+          "ramGb": 12,
+          "monthlyUsd": 31.99,
+          "firstMonthPromoUsd": 31.99
+        },
+        {
+          "ramGb": 16,
+          "monthlyUsd": 42.99,
+          "firstMonthPromoUsd": 42.99
+        },
+        {
+          "ramGb": 32,
+          "monthlyUsd": 82.99,
+          "firstMonthPromoUsd": 82.99
+        }
+      ],
+      "quarterlyDiscountPct": 10,
+      "annualDiscountPct": 20,
+      "cpuSpec": "AMD EPYC / Ryzen Enterprise NVMe Clusters",
+      "cpuClockScore": 8.4,
+      "nvmeStorage": "NVMe SSD",
+      "ddosProtection": "Included (Corero + Bulwark multi-layer protection)",
+      "regions": {
+        "na": [
+          "US East (Washington DC)",
+          "US Central (Dallas)",
+          "US West (Los Angeles)"
+        ],
+        "eu": [
+          "Germany (Frankfurt)",
+          "United Kingdom (London)"
+        ],
+        "apac": [
+          "Japan (Tokyo)",
+          "Taiwan (Taipei)",
+          "Singapore",
+          "Australia (Sydney)"
+        ]
+      },
+      "nodeCount": 11,
+      "modInstaller": true,
+      "modInstallerNote": "One-click Steam Workshop, BepInEx, and official console crossplay presets",
+      "controlPanel": "GPORTAL Gamecloud",
+      "dedicatedIpMonthlyUsd": 0,
+      "backupsNote": "Automated backup slots included (50 GB save space)",
+      "refundPolicy": "72-hour support-reviewed refund policy",
+      "supportChannel": "24/7 ticket & phone support (EN/DE)",
+      "officialUrl": "https://www.g-portal.com/",
+      "tagline": "Slot-based Gamecloud hosting with strong Enshrouded, Valheim, Conan Exiles, and APAC coverage.",
+      "bestFor": "Small-to-mid survival squads (4–16 players) who swap games monthly via Gamecloud.",
+      "pros": [
+        "Gamecloud lets you reallocate rented slots across 100+ games with zero re-billing",
+        "Strong Asia-Pacific footprint including Tokyo, Taipei, Singapore, and Sydney",
+        "Clean, fast deployment for Valheim, Enshrouded, V Rising, and Conan Exiles",
+        "Lower per-slot pricing than Nitrado on most survival titles"
+      ],
+      "cons": [
+        "Slot-based billing penalizes large 32–64 player servers compared to flat RAM hosts",
+        "Does not expose exact RAM GB caps on standard slot packages",
+        "Heavy custom modpacks have less granular JVM/startup flag control than Pterodactyl hosts"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "sparkedhost",
+      "name": "SparkedHost",
+      "shortName": "SparkedHost",
+      "billingModel": "ram",
+      "billingModelLabel": "RAM-Based (Budget & Enterprise Ryzen)",
+      "referencePricePerGbUsd": 1.65,
+      "slotPriceUsd": null,
+      "minRamGb": 2,
+      "maxRamGb": 32,
+      "ramTiers": [
+        {
+          "ramGb": 2,
+          "monthlyUsd": 3.3,
+          "firstMonthPromoUsd": 3.3
+        },
+        {
+          "ramGb": 4,
+          "monthlyUsd": 6.6,
+          "firstMonthPromoUsd": 6.6
+        },
+        {
+          "ramGb": 6,
+          "monthlyUsd": 9.9,
+          "firstMonthPromoUsd": 9.9
+        },
+        {
+          "ramGb": 8,
+          "monthlyUsd": 13.2,
+          "firstMonthPromoUsd": 13.2
+        },
+        {
+          "ramGb": 12,
+          "monthlyUsd": 19.8,
+          "firstMonthPromoUsd": 19.8
+        },
+        {
+          "ramGb": 16,
+          "monthlyUsd": 26.4,
+          "firstMonthPromoUsd": 26.4
+        },
+        {
+          "ramGb": 32,
+          "monthlyUsd": 52.8,
+          "firstMonthPromoUsd": 52.8
+        }
+      ],
+      "quarterlyDiscountPct": 5,
+      "annualDiscountPct": 15,
+      "cpuSpec": "AMD Ryzen 5 7600 / Ryzen 9 7900X (up to 5.4 GHz on Enterprise)",
+      "cpuClockScore": 9.4,
+      "nvmeStorage": "NVMe SSD (RAID 10)",
+      "ddosProtection": "Included (Cosmic Guard / Path.net game filtering)",
+      "regions": {
+        "na": [
+          "US East (Miami, Virginia)",
+          "US Central (Dallas)",
+          "US West (Salt Lake City, Seattle)"
+        ],
+        "eu": [
+          "United Kingdom (London)",
+          "Germany (Frankfurt)",
+          "Netherlands (Amsterdam)"
+        ],
+        "apac": [
+          "Singapore",
+          "India (Mumbai)",
+          "Australia (Sydney)"
+        ]
+      },
+      "nodeCount": 11,
+      "modInstaller": true,
+      "modInstallerNote": "One-click CurseForge, Modrinth, plugin manager, and Steam Workshop",
+      "controlPanel": "Apollo Panel (Custom Pterodactyl)",
+      "dedicatedIpMonthlyUsd": 3,
+      "backupsNote": "3–5 automated backup slots included",
+      "refundPolicy": "48-hour money-back guarantee",
+      "supportChannel": "24/7 ticket & active Discord support",
+      "officialUrl": "https://sparkedhost.com/",
+      "tagline": "High-clock Ryzen 7000 silicon and Pterodactyl power at ~$1.65/GB reference pricing.",
+      "bestFor": "Value-focused Minecraft, Palworld, Terraria, and Factorio admins seeking modern Ryzen clocks under $2/GB.",
+      "pros": [
+        "Standout price-to-performance ratio ($1.00/GB Budget to $2.20/GB Enterprise Ryzen 7000)",
+        "Modern Apollo (Pterodactyl) panel with SFTP, schedules, split servers, and mod installers",
+        "Cosmic Guard DDoS mitigation handles game-layer UDP floods well",
+        "No deceptive first-month promo-to-renewal price doubling"
+      ],
+      "cons": [
+        "48-hour refund window is shorter than Apex or Hostinger",
+        "Budget Xeon nodes ($1.00/GB) can bottleneck heavy modpacks; Enterprise tier is preferred",
+        "Smaller catalog of console-crossplay games than Nitrado or GPORTAL"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "zap-hosting",
+      "name": "Zap-Hosting",
+      "shortName": "Zap-Hosting",
+      "billingModel": "hybrid",
+      "billingModelLabel": "Hybrid (Slots + Configurable RAM Boosts)",
+      "referencePricePerGbUsd": 2.65,
+      "slotPriceUsd": 0.9,
+      "minRamGb": 4,
+      "maxRamGb": 32,
+      "ramTiers": [
+        {
+          "ramGb": 4,
+          "monthlyUsd": 10.6,
+          "firstMonthPromoUsd": 10.6
+        },
+        {
+          "ramGb": 8,
+          "monthlyUsd": 21.2,
+          "firstMonthPromoUsd": 21.2
+        },
+        {
+          "ramGb": 12,
+          "monthlyUsd": 31.8,
+          "firstMonthPromoUsd": 31.8
+        },
+        {
+          "ramGb": 16,
+          "monthlyUsd": 42.4,
+          "firstMonthPromoUsd": 42.4
+        },
+        {
+          "ramGb": 32,
+          "monthlyUsd": 84.8,
+          "firstMonthPromoUsd": 84.8
+        }
+      ],
+      "quarterlyDiscountPct": 10,
+      "annualDiscountPct": 20,
+      "cpuSpec": "Intel Xeon E5 / AMD Ryzen 9 (Performance CPU add-on optional)",
+      "cpuClockScore": 8.2,
+      "nvmeStorage": "NVMe SSD",
+      "ddosProtection": "Included (AS60781 / Arbor automated protection)",
+      "regions": {
+        "na": [
+          "US East (Ashburn)",
+          "US Central (Dallas)",
+          "US West (Los Angeles)"
+        ],
+        "eu": [
+          "Germany (Frankfurt)",
+          "United Kingdom (London)",
+          "Finland (Helsinki)"
+        ],
+        "apac": [
+          "Singapore",
+          "Australia (Sydney)"
+        ]
+      },
+      "nodeCount": 9,
+      "modInstaller": true,
+      "modInstallerNote": "Official FiveM txAdmin one-click setup, RedM, CurseForge, and Steam Workshop",
+      "controlPanel": "ZAP Web Interface",
+      "dedicatedIpMonthlyUsd": 3.5,
+      "backupsNote": "Automated backups available; offsite storage add-on optional",
+      "refundPolicy": "14-day EU statutory withdrawal (prepaid credit rules apply)",
+      "supportChannel": "Live chat, ticket system, and Discord",
+      "officialUrl": "https://zap-hosting.com/",
+      "tagline": "Official FiveM hosting partner with hybrid RAM/slot configurator and prepaid lifetime options.",
+      "bestFor": "FiveM (GTA V RP) servers with txAdmin and communities wanting optional one-time Lifetime buyouts.",
+      "pros": [
+        "Official FiveM partner with turnkey txAdmin, ESX, and QBCore templates",
+        "Unique Lifetime server buyout option eliminates recurring monthly bills",
+        "Granular configurator lets you scale RAM, slots, and CPU tier independently",
+        "100+ games with instant switching on standard Gameserver Cloud"
+      ],
+      "cons": [
+        "Add-ons (Performance CPU, extra RAM, dedicated IP) add up fast in the cart",
+        "Default Xeon hardware lags behind Ryzen 9 unless you pay for the Performance upgrade",
+        "Refunds often default to ZAP account credit rather than original payment method"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "nodecraft",
+      "name": "Nodecraft",
+      "shortName": "Nodecraft",
+      "billingModel": "ram",
+      "billingModelLabel": "RAM-Based (Save & Swap Unlimited Slots)",
+      "referencePricePerGbUsd": 4.25,
+      "slotPriceUsd": null,
+      "minRamGb": 2,
+      "maxRamGb": 32,
+      "ramTiers": [
+        {
+          "ramGb": 2,
+          "monthlyUsd": 9.98,
+          "firstMonthPromoUsd": 9.98
+        },
+        {
+          "ramGb": 4,
+          "monthlyUsd": 19.98,
+          "firstMonthPromoUsd": 19.98
+        },
+        {
+          "ramGb": 6,
+          "monthlyUsd": 29.98,
+          "firstMonthPromoUsd": 29.98
+        },
+        {
+          "ramGb": 8,
+          "monthlyUsd": 35.98,
+          "firstMonthPromoUsd": 35.98
+        },
+        {
+          "ramGb": 12,
+          "monthlyUsd": 51.98,
+          "firstMonthPromoUsd": 51.98
+        },
+        {
+          "ramGb": 16,
+          "monthlyUsd": 67.98,
+          "firstMonthPromoUsd": 67.98
+        },
+        {
+          "ramGb": 32,
+          "monthlyUsd": 129.98,
+          "firstMonthPromoUsd": 129.98
+        }
+      ],
+      "quarterlyDiscountPct": 10,
+      "annualDiscountPct": 20,
+      "cpuSpec": "AMD Ryzen 9 5950X / Intel Xeon E-2288G (4.7+ GHz, max 12 tenants/node)",
+      "cpuClockScore": 9.3,
+      "nvmeStorage": "Enterprise NVMe SSD + Cloud Save Library",
+      "ddosProtection": "Included (enterprise L3/L4/L7 game filtering)",
+      "regions": {
+        "na": [
+          "US East (Virginia, Miami)",
+          "US Central (Dallas, Chicago)",
+          "US West (Los Angeles, Seattle)"
+        ],
+        "eu": [
+          "United Kingdom (London)",
+          "Netherlands (Amsterdam)",
+          "Germany (Frankfurt)"
+        ],
+        "apac": [
+          "Singapore",
+          "Australia (Sydney)"
+        ]
+      },
+      "nodeCount": 14,
+      "modInstaller": true,
+      "modInstallerNote": "One-click modpack installer plus Save & Swap instant game switching",
+      "controlPanel": "Nodepanel 2",
+      "dedicatedIpMonthlyUsd": 5,
+      "backupsNote": "Cloud Save & Swap preserves worlds across game switches",
+      "refundPolicy": "7-day money-back guarantee",
+      "supportChannel": "Live chat, email, and phone support",
+      "officialUrl": "https://nodecraft.com/",
+      "tagline": "Low-density nodes (max 12 tenants) with Save & Swap cloud library and zero slot caps.",
+      "bestFor": "Friend groups that rotate games every few weeks and want zero CPU oversubscription.",
+      "pros": [
+        "Hard cap of ~12 customers per physical server prevents noisy-neighbor lag",
+        "Save & Swap archives inactive worlds in the cloud so you can hop between games freely",
+        "Nodepanel 2 is among the cleanest, fastest mobile-friendly panels in the industry",
+        "Zero player-slot caps on any supported game"
+      ],
+      "cons": [
+        "Highest $/GB rate ($4.25–$5.00/GB) in our 12-host matrix",
+        "16–32 GB survival titles (Palworld, ARK) get very pricey compared to Hostinger or GravelHost",
+        "Dedicated IP costs $5.00/mo extra"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "dathost",
+      "name": "DatHost",
+      "shortName": "DatHost",
+      "billingModel": "slot",
+      "billingModelLabel": "Flat-Rate Per Game Server (High-Clock Nodes)",
+      "referencePricePerGbUsd": 1.95,
+      "slotPriceUsd": 0.75,
+      "minRamGb": 4,
+      "maxRamGb": 32,
+      "ramTiers": [
+        {
+          "ramGb": 4,
+          "monthlyUsd": 13.9,
+          "firstMonthPromoUsd": 13.9
+        },
+        {
+          "ramGb": 8,
+          "monthlyUsd": 16.9,
+          "firstMonthPromoUsd": 16.9
+        },
+        {
+          "ramGb": 12,
+          "monthlyUsd": 21.9,
+          "firstMonthPromoUsd": 21.9
+        },
+        {
+          "ramGb": 16,
+          "monthlyUsd": 28.9,
+          "firstMonthPromoUsd": 28.9
+        },
+        {
+          "ramGb": 32,
+          "monthlyUsd": 54.9,
+          "firstMonthPromoUsd": 54.9
+        }
+      ],
+      "quarterlyDiscountPct": 5,
+      "annualDiscountPct": 12,
+      "cpuSpec": "AMD Ryzen 9 7950X / Intel Core i9 (high single-core boost)",
+      "cpuClockScore": 9.7,
+      "nvmeStorage": "Enterprise NVMe SSD",
+      "ddosProtection": "Included (low-latency edge scrubbing for FPS & survival)",
+      "regions": {
+        "na": [
+          "US East (New York, Miami, Atlanta)",
+          "US Central (Chicago, Dallas)",
+          "US West (Los Angeles, Seattle)"
+        ],
+        "eu": [
+          "Germany (Frankfurt)",
+          "Sweden (Stockholm)",
+          "Netherlands (Amsterdam)",
+          "UK (London)",
+          "Spain (Madrid)",
+          "Poland (Warsaw)"
+        ],
+        "apac": [
+          "Singapore",
+          "Japan (Tokyo)",
+          "Australia (Sydney)",
+          "Hong Kong"
+        ]
+      },
+      "nodeCount": 26,
+      "modInstaller": true,
+      "modInstallerNote": "One-click CounterStrikeSharp, Sourcemod, MatchZy, BepInEx, and Steam Workshop",
+      "controlPanel": "DatHost Panel + Developer REST API",
+      "dedicatedIpMonthlyUsd": 0,
+      "backupsNote": "Automated backups + GOTV/demo recording storage on CS2",
+      "refundPolicy": "7-day money-back guarantee",
+      "supportChannel": "Fast email & ticket support (engineering-led)",
+      "officialUrl": "https://dathost.net/",
+      "tagline": "26+ low-latency global regions and Ryzen 9 7950X silicon built for CS2 and flat-rate survival servers.",
+      "bestFor": "Counter-Strike 2 scrims/tournaments, Valheim, Palworld, Enshrouded, and latency-sensitive global squads.",
+      "pros": [
+        "Industry gold standard for CS2 hosting with 26+ regions and full REST API automation",
+        "Flat-rate survival plans (Palworld, Valheim, Enshrouded) include generous RAM without nickel-and-diming",
+        "Top-tier single-thread CPU performance (Ryzen 9 7950X) for high tick stability",
+        "Clean transparent pricing with zero upsell clutter"
+      ],
+      "cons": [
+        "Curated catalog (~15 flagship titles) — does not host niche games like Arma 3 or Vintage Story",
+        "No Minecraft Java modpack storefront like BisectHosting or Apex",
+        "No phone or 24/7 live chat support"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "gravelhost",
+      "name": "GravelHost",
+      "shortName": "GravelHost",
+      "billingModel": "ram",
+      "billingModelLabel": "RAM-Based (Budget, Premium & Ultra)",
+      "referencePricePerGbUsd": 1.35,
+      "slotPriceUsd": null,
+      "minRamGb": 2,
+      "maxRamGb": 32,
+      "ramTiers": [
+        {
+          "ramGb": 2,
+          "monthlyUsd": 2.7,
+          "firstMonthPromoUsd": 2.7
+        },
+        {
+          "ramGb": 4,
+          "monthlyUsd": 5.4,
+          "firstMonthPromoUsd": 5.4
+        },
+        {
+          "ramGb": 6,
+          "monthlyUsd": 8.1,
+          "firstMonthPromoUsd": 8.1
+        },
+        {
+          "ramGb": 8,
+          "monthlyUsd": 10.8,
+          "firstMonthPromoUsd": 10.8
+        },
+        {
+          "ramGb": 12,
+          "monthlyUsd": 16.2,
+          "firstMonthPromoUsd": 16.2
+        },
+        {
+          "ramGb": 16,
+          "monthlyUsd": 21.6,
+          "firstMonthPromoUsd": 21.6
+        },
+        {
+          "ramGb": 32,
+          "monthlyUsd": 43.2,
+          "firstMonthPromoUsd": 43.2
+        }
+      ],
+      "quarterlyDiscountPct": 8,
+      "annualDiscountPct": 18,
+      "cpuSpec": "AMD Ryzen 5 5600X / Ryzen 9 7900X (up to 5.4 GHz on Ultra)",
+      "cpuClockScore": 8.8,
+      "nvmeStorage": "NVMe SSD (RAID 10)",
+      "ddosProtection": "Included (Cosmic Guard 3+ Tbps)",
+      "regions": {
+        "na": [
+          "US East (New York, Miami)",
+          "US Central (Dallas)",
+          "US West (Los Angeles)"
+        ],
+        "eu": [
+          "Germany (Frankfurt)",
+          "Netherlands (Amsterdam)",
+          "United Kingdom (London)"
+        ],
+        "apac": [
+          "Singapore",
+          "Australia (Sydney)"
+        ]
+      },
+      "nodeCount": 9,
+      "modInstaller": true,
+      "modInstallerNote": "One-click Modrinth, CurseForge, FiveM txAdmin, and Steam Workshop installer",
+      "controlPanel": "Custom Pterodactyl Panel",
+      "dedicatedIpMonthlyUsd": 3,
+      "backupsNote": "3+ automated backup slots included",
+      "refundPolicy": "72-hour money-back guarantee",
+      "supportChannel": "24/7 Discord & ticket support",
+      "officialUrl": "https://gravelhost.com/",
+      "tagline": "Lowest managed RAM pricing (~$1.35/GB reference) with Cosmic Guard DDoS and Pterodactyl.",
+      "bestFor": "Budget-conscious Minecraft, FiveM, Rust, and Palworld servers that still want a managed game panel.",
+      "pros": [
+        "Lowest true $/GB among managed Pterodactyl game hosts ($0.90/GB Budget, $1.35/GB avg, $2.00/GB Ultra)",
+        "Cosmic Guard 3+ Tbps DDoS protection included even on entry plans",
+        "Supports both Minecraft modpacks and FiveM txAdmin in one clean panel",
+        "Consistent renewal pricing with no surprise 2x jumps"
+      ],
+      "cons": [
+        "Newer brand with smaller support team than legacy giants like Apex or Bisect",
+        "Budget tier uses older Xeon/Ryzen 5 chips; choose Premium/Ultra for modded survival",
+        "Fewer Asia-Pacific edge locations than DatHost or GPORTAL"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "pingperfect",
+      "name": "PingPerfect",
+      "shortName": "PingPerfect",
+      "billingModel": "hybrid",
+      "billingModelLabel": "Hybrid (Slots + RAM/CPU Boost Add-Ons)",
+      "referencePricePerGbUsd": 2.45,
+      "slotPriceUsd": 0.95,
+      "minRamGb": 4,
+      "maxRamGb": 32,
+      "ramTiers": [
+        {
+          "ramGb": 4,
+          "monthlyUsd": 10.5,
+          "firstMonthPromoUsd": 10.5
+        },
+        {
+          "ramGb": 8,
+          "monthlyUsd": 19.6,
+          "firstMonthPromoUsd": 19.6
+        },
+        {
+          "ramGb": 12,
+          "monthlyUsd": 29.4,
+          "firstMonthPromoUsd": 29.4
+        },
+        {
+          "ramGb": 16,
+          "monthlyUsd": 39.2,
+          "firstMonthPromoUsd": 39.2
+        },
+        {
+          "ramGb": 32,
+          "monthlyUsd": 78.4,
+          "firstMonthPromoUsd": 78.4
+        }
+      ],
+      "quarterlyDiscountPct": 5,
+      "annualDiscountPct": 15,
+      "cpuSpec": "AMD Ryzen 7 / Intel Xeon Enterprise (CPU priority boosts optional)",
+      "cpuClockScore": 8.5,
+      "nvmeStorage": "NVMe SSD (optional NVMe tier upgrades)",
+      "ddosProtection": "Included (standard datacenter DDoS mitigation)",
+      "regions": {
+        "na": [
+          "US East (New York, Miami)",
+          "US Central (Chicago, Dallas)",
+          "US West (Los Angeles, Seattle)"
+        ],
+        "eu": [
+          "United Kingdom (London)",
+          "Germany (Frankfurt)",
+          "France (Paris)",
+          "Sweden (Stockholm)"
+        ],
+        "apac": [
+          "Singapore",
+          "Australia (Sydney)",
+          "Japan (Tokyo)"
+        ]
+      },
+      "nodeCount": 25,
+      "modInstaller": true,
+      "modInstallerNote": "One-click Steam Workshop, Oxide/uMod, BepInEx, and TCAdmin mod manager across 160+ games",
+      "controlPanel": "PingPerfect Game Panel (TCAdmin)",
+      "dedicatedIpMonthlyUsd": 4.5,
+      "backupsNote": "Automated backup system + free web hosting add-on",
+      "refundPolicy": "48-hour money-back guarantee",
+      "supportChannel": "24/7 ticket support",
+      "officialUrl": "https://pingperfect.com/",
+      "tagline": "160+ supported games across 25 global regions — strong coverage for milsim and niche survival.",
+      "bestFor": "Arma 3, DayZ, Conan Exiles, Vintage Story, Grounded, Soulmask, and lesser-hosted indie titles.",
+      "pros": [
+        "Supports 160+ games including Arma 3, DayZ, Vintage Story, Foundry, and Abiotic Factor",
+        "25+ global server locations covering NA, EU, APAC, and South Africa",
+        "Free 48-hour trial available on select titles plus included basic web hosting",
+        "Configurable CPU priority and extra RAM sliders for heavy modded worlds"
+      ],
+      "cons": [
+        "TCAdmin panel interface feels dated compared to Apollo, Nodepanel 2, or Starbase",
+        "Optional CPU priority, NVMe, and RAM add-ons increase the real checkout total",
+        "48-hour refund window requires quick initial testing"
+      ],
+      "verifiedAt": "2026-12-16"
+    }
+  ],
+  "games": [
+    {
+      "slug": "minecraft-server-hosting",
+      "shortSlug": "minecraft",
+      "name": "Minecraft",
+      "subtitle": "Java, Bedrock & Modded (Paper, Forge, Fabric, NeoForge)",
+      "genre": "Sandbox & Factory",
+      "baseRamGb": 2,
+      "ramPerPlayerMb": 220,
+      "lightModMultiplier": 1.35,
+      "heavyModMultiplier": 2.2,
+      "recommendedCpuGhz": "4.5+ GHz single-thread",
+      "cpuSensitivity": "Extreme",
+      "defaultPlayers": 10,
+      "maxRecommendedPlayers": 64,
+      "bandwidthPerPlayerKbps": 180,
+      "defaultPort": "25565 (TCP/UDP) / 19132 (Bedrock UDP)",
+      "supportedHostSlugs": [
+        "sparkedhost",
+        "gravelhost",
+        "hostinger-game-panel",
+        "shockbyte",
+        "bisecthosting",
+        "apex-hosting",
+        "nodecraft",
+        "zap-hosting",
+        "nitrado",
+        "gportal",
+        "pingperfect"
+      ],
+      "summary": "Minecraft's main game loop runs predominantly on a single CPU thread, while Forge/NeoForge modpacks like All The Mods or RLCraft consume 8–16 GB RAM even with 6–10 players.",
+      "pitfalls": [
+        "Buying 16 GB RAM on an older 3.2 GHz Xeon still causes TPS drops during elytra chunk generation — prioritize Ryzen 7000/5000 single-thread clock speed first.",
+        "Allocating 100% of container RAM to the JVM (-Xmx) triggers OOM killer crashes; leave 10%–15% headroom and use Aikar's G1GC or ZGC flags.",
+        "Vanilla Paper/Purpur runs cleanly on 4 GB for 10 players, whereas 300+ mod packs require 8–12 GB minimum before players even explore.",
+        "Pre-generate chunks with Chunky before launch day to cut initial exploration CPU spikes by 60%+."
+      ]
+    },
+    {
+      "slug": "palworld-server-hosting",
+      "shortSlug": "palworld",
+      "name": "Palworld",
+      "subtitle": "32-Player Co-Op Survival & Creature Automation",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 10,
+      "ramPerPlayerMb": 550,
+      "lightModMultiplier": 1.25,
+      "heavyModMultiplier": 1.55,
+      "recommendedCpuGhz": "4.4+ GHz multi-core (4+ threads)",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 8,
+      "maxRecommendedPlayers": 32,
+      "bandwidthPerPlayerKbps": 320,
+      "defaultPort": "8211 (UDP) / 27015 (Query)",
+      "supportedHostSlugs": [
+        "hostinger-game-panel",
+        "gravelhost",
+        "sparkedhost",
+        "dathost",
+        "shockbyte",
+        "pingperfect",
+        "gportal",
+        "nitrado",
+        "zap-hosting",
+        "bisecthosting",
+        "apex-hosting",
+        "nodecraft"
+      ],
+      "summary": "Palworld is one of the most RAM-hungry dedicated servers on the market due to active Pal AI pathfinding across multiple guild bases and gradual memory growth over long uptimes.",
+      "pitfalls": [
+        "4 GB and 8 GB plans frequently crash once 4–6 players build multi-base Pal production chains; 16 GB is the practical floor for stress-free guilds.",
+        "Schedule automated daily restarts every 12–24 hours to flush Unreal Engine memory creep before RAM hits container limits.",
+        "RAM-billed premium hosts ($3.75–$4.25/GB) can cost $60–$68/mo at 16 GB, whereas Hostinger KVM ($29.99/mo renewal), GravelHost ($21.60/mo), and DatHost ($28.90/mo flat) cut bills in half.",
+        "Always verify NVMe storage and automated world backups because abrupt OOM crashes can corrupt Level.sav."
+      ]
+    },
+    {
+      "slug": "valheim-server-hosting",
+      "shortSlug": "valheim",
+      "name": "Valheim",
+      "subtitle": "10-Player Viking Co-Op & Valheim Plus / BepInEx Modding",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 3,
+      "ramPerPlayerMb": 180,
+      "lightModMultiplier": 1.3,
+      "heavyModMultiplier": 1.75,
+      "recommendedCpuGhz": "4.2+ GHz single-thread",
+      "cpuSensitivity": "Moderate",
+      "defaultPlayers": 8,
+      "maxRecommendedPlayers": 16,
+      "bandwidthPerPlayerKbps": 200,
+      "defaultPort": "2456–2458 (UDP)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "shockbyte",
+        "dathost",
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "zap-hosting",
+        "bisecthosting",
+        "apex-hosting",
+        "nodecraft"
+      ],
+      "summary": "Valheim has modest base RAM needs (4–6 GB for Vanilla), but terraforming-heavy Ashlands/Mistlands bases and BepInEx mod packs rapidly raise memory and network send-rate demands.",
+      "pitfalls": [
+        "Valheim uses peer-assisted zone ownership: the first player to enter a zone simulates its physics, so network latency to the datacenter matters more than giant RAM allocations.",
+        "Heavy BepInEx mod packs (Epic Loot, Creature Level & Loot Control, Valheim Plus) push a 10-player server from 4 GB up to 8 GB.",
+        "Enable Crossplay (`-crossplay`) only when Xbox players join; PlayFab relay routing can slightly increase ping for Steam-only squads."
+      ]
+    },
+    {
+      "slug": "ark-server-hosting",
+      "shortSlug": "ark",
+      "name": "ARK: Survival Ascended",
+      "subtitle": "Unreal Engine 5 Survival, Crossplay & Cluster Hosting",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 12,
+      "ramPerPlayerMb": 450,
+      "lightModMultiplier": 1.25,
+      "heavyModMultiplier": 1.65,
+      "recommendedCpuGhz": "4.6+ GHz (4+ dedicated threads)",
+      "cpuSensitivity": "Extreme",
+      "defaultPlayers": 16,
+      "maxRecommendedPlayers": 64,
+      "bandwidthPerPlayerKbps": 350,
+      "defaultPort": "7777 (UDP) / 27015 (Query)",
+      "supportedHostSlugs": [
+        "nitrado",
+        "hostinger-game-panel",
+        "gravelhost",
+        "sparkedhost",
+        "pingperfect"
+      ],
+      "summary": "ARK: Survival Ascended (UE5) demands 12–16 GB RAM per map before mods, and commercial console-crossplay hosting is exclusively partnered with Nitrado while PC self-managed KVM/VPS remains viable for Steam/crossplay admins.",
+      "pitfalls": [
+        "Nitrado holds the official commercial managed hosting exclusivity for ARK: Survival Ascended; third-party panels cannot advertise turnkey ASA game slots without self-managed VPS/KVM deployment.",
+        "Running a 2-map or 3-map cluster multiplies RAM linearly (each map needs ~12–16 GB) — never squeeze two UE5 maps onto 16 GB.",
+        "Large CurseForge dino/structure mods dramatically extend server boot times and require NVMe SSDs to avoid timeout loops."
+      ]
+    },
+    {
+      "slug": "rust-server-hosting",
+      "shortSlug": "rust",
+      "name": "Rust",
+      "subtitle": "High-Entity PvP Survival, Oxide / uMod & Carbon Plugins",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 8,
+      "ramPerPlayerMb": 160,
+      "lightModMultiplier": 1.25,
+      "heavyModMultiplier": 1.6,
+      "recommendedCpuGhz": "4.8+ GHz single-thread",
+      "cpuSensitivity": "Extreme",
+      "defaultPlayers": 32,
+      "maxRecommendedPlayers": 64,
+      "bandwidthPerPlayerKbps": 280,
+      "defaultPort": "28015 (UDP) / 28016 (RCON)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "shockbyte",
+        "pingperfect",
+        "gportal",
+        "nitrado",
+        "zap-hosting",
+        "bisecthosting",
+        "apex-hosting",
+        "nodecraft"
+      ],
+      "summary": "Rust memory scales with map size (3000–4500 seed) and entity count (often 150k–300k+ entities late in a wipe), making 12–16 GB RAM and elite single-thread CPU mandatory.",
+      "pitfalls": [
+        "A 4000-size procedural map consumes 9–11 GB RAM on day 1 and climbs to 16+ GB mid-wipe as player bases accumulate entities.",
+        "Rust is notoriously sensitive to DDoS attacks during raids — always verify game-aware UDP mitigation (Cosmic Guard, SteelShield, or Path.net).",
+        "For 10–30 player friend wipes, shrink map size to 3000–3500 to cut RAM consumption by 30% and double server FPS."
+      ]
+    },
+    {
+      "slug": "fivem-server-hosting",
+      "shortSlug": "fivem",
+      "name": "FiveM (GTA V RP)",
+      "subtitle": "txAdmin, QBCore, ESX & Custom MLO Roleplay Servers",
+      "genre": "Roleplay & Open World",
+      "baseRamGb": 4,
+      "ramPerPlayerMb": 120,
+      "lightModMultiplier": 1.4,
+      "heavyModMultiplier": 2,
+      "recommendedCpuGhz": "4.6+ GHz single-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 32,
+      "maxRecommendedPlayers": 64,
+      "bandwidthPerPlayerKbps": 350,
+      "defaultPort": "30120 (TCP/UDP) / 40120 (txAdmin)",
+      "supportedHostSlugs": [
+        "zap-hosting",
+        "gravelhost",
+        "hostinger-game-panel",
+        "sparkedhost",
+        "pingperfect"
+      ],
+      "summary": "FiveM RP servers combine OneSync player sync, SQL database queries, and streamed MLO/vehicle assets — demanding fast NVMe I/O, low-latency SQL, and 8–16 GB RAM for QBCore/ESX.",
+      "pitfalls": [
+        "Remember Cfx.re Patreon / Portal key limits: more than 48 concurrent slots with OneSync Infinity requires an active Cfx.re Element Club subscription in addition to your server host bill.",
+        "Unoptimized custom cars and MLO interiors bloat client download bandwidth and server RAM far faster than player count alone.",
+        "Ensure your host includes a local MySQL/MariaDB database on the same node to prevent oxmysql lag spikes."
+      ]
+    },
+    {
+      "slug": "terraria-server-hosting",
+      "shortSlug": "terraria",
+      "name": "Terraria",
+      "subtitle": "Vanilla, TShock & tModLoader (Calamity / Thorium)",
+      "genre": "Sandbox & Factory",
+      "baseRamGb": 1.5,
+      "ramPerPlayerMb": 80,
+      "lightModMultiplier": 1.35,
+      "heavyModMultiplier": 1.9,
+      "recommendedCpuGhz": "3.8+ GHz single-thread",
+      "cpuSensitivity": "Moderate",
+      "defaultPlayers": 8,
+      "maxRecommendedPlayers": 32,
+      "bandwidthPerPlayerKbps": 110,
+      "defaultPort": "7777 (TCP)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "shockbyte",
+        "hostinger-game-panel",
+        "bisecthosting",
+        "apex-hosting",
+        "nodecraft",
+        "pingperfect",
+        "zap-hosting",
+        "gportal",
+        "nitrado"
+      ],
+      "summary": "Vanilla Terraria is ultra-lightweight (2 GB handles 8–16 players easily), while 64-bit tModLoader with Calamity + Fargo's Souls bumps requirements to 4–6 GB RAM.",
+      "pitfalls": [
+        "Large worlds on tModLoader (Calamity + Magic Storage) use 2–3x more RAM than Vanilla — never buy a 1 GB tier for modded runs.",
+        "Do not overpay for 8–12 GB plans on Terraria unless you run dozens of concurrent content mods; a $2.70–$6.60/mo 2–4 GB plan is plenty.",
+        "Check whether the host supports 64-bit tModLoader natively so large mod collections do not hit legacy 4 GB memory ceilings."
+      ]
+    },
+    {
+      "slug": "enshrouded-server-hosting",
+      "shortSlug": "enshrouded",
+      "name": "Enshrouded",
+      "subtitle": "16-Player Voxel Action-RPG & Persistent Terrain Building",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 8,
+      "ramPerPlayerMb": 420,
+      "lightModMultiplier": 1.15,
+      "heavyModMultiplier": 1.35,
+      "recommendedCpuGhz": "4.4+ GHz (4+ threads)",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 8,
+      "maxRecommendedPlayers": 16,
+      "bandwidthPerPlayerKbps": 260,
+      "defaultPort": "15636–15637 (UDP)",
+      "supportedHostSlugs": [
+        "hostinger-game-panel",
+        "gravelhost",
+        "sparkedhost",
+        "dathost",
+        "gportal",
+        "nitrado",
+        "shockbyte",
+        "pingperfect",
+        "bisecthosting",
+        "apex-hosting",
+        "zap-hosting",
+        "nodecraft"
+      ],
+      "summary": "Enshrouded's custom voxel engine tracks thousands of Flame Altar terrain edits and defaults to 16 max players, needing 10–16 GB RAM and crisp multi-core CPU throughput.",
+      "pitfalls": [
+        "Voxel world saves grow rapidly when 8–16 players excavate underground bases; ensure fast NVMe storage so world saves do not trigger rubber-banding.",
+        "8 GB RAM works for 2–4 friends early game, but 12–16 GB prevents stuttering once players spread across multiple distant biomes simultaneously.",
+        "Linux hosts run Enshrouded via Proton/Wine; pick hosts with tuned container profiles (DatHost, Hostinger AMP, GPORTAL, BisectHosting)."
+      ]
+    },
+    {
+      "slug": "satisfactory-server-hosting",
+      "shortSlug": "satisfactory",
+      "name": "Satisfactory",
+      "subtitle": "1.0 Megafactory Co-Op Automation Server",
+      "genre": "Sandbox & Factory",
+      "baseRamGb": 6,
+      "ramPerPlayerMb": 380,
+      "lightModMultiplier": 1.25,
+      "heavyModMultiplier": 1.6,
+      "recommendedCpuGhz": "4.6+ GHz single-thread",
+      "cpuSensitivity": "Extreme",
+      "defaultPlayers": 6,
+      "maxRecommendedPlayers": 16,
+      "bandwidthPerPlayerKbps": 290,
+      "defaultPort": "7777 (TCP/UDP)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "dathost",
+        "shockbyte",
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "bisecthosting",
+        "apex-hosting",
+        "nodecraft",
+        "zap-hosting"
+      ],
+      "summary": "Satisfactory scales less by player count and more by Phase 4/5 factory entity count — late-game nuclear megafactories require 12–16 GB RAM and elite single-thread CPU clocks.",
+      "pitfalls": [
+        "A fresh Tier 1 save uses only 4 GB RAM, fooling admins into under-provisioning; by Tier 8–9, save files swell and RAM usage climbs past 12 GB.",
+        "Satisfactory 1.0 uses port 7777 over both TCP and UDP (HTTPS API + game traffic) — verify your host forwards TCP 7777 properly.",
+        "Autosave pauses scale with NVMe write speed and CPU clock; increase autosave interval from 5 to 15 minutes in late game."
+      ]
+    },
+    {
+      "slug": "cs2-server-hosting",
+      "shortSlug": "cs2",
+      "name": "Counter-Strike 2 (CS2)",
+      "subtitle": "Competitive 5v5 Scrims, Retakes, Surf & CounterStrikeSharp",
+      "genre": "FPS & Tactical",
+      "baseRamGb": 2,
+      "ramPerPlayerMb": 75,
+      "lightModMultiplier": 1.2,
+      "heavyModMultiplier": 1.5,
+      "recommendedCpuGhz": "5.0+ GHz single-thread",
+      "cpuSensitivity": "Extreme",
+      "defaultPlayers": 12,
+      "maxRecommendedPlayers": 32,
+      "bandwidthPerPlayerKbps": 260,
+      "defaultPort": "27015 (TCP/UDP)",
+      "supportedHostSlugs": [
+        "dathost",
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "zap-hosting",
+        "hostinger-game-panel",
+        "sparkedhost"
+      ],
+      "summary": "CS2 servers consume very little RAM (2–4 GB) but demand rock-bottom network jitter, high single-core boost (Ryzen 9 7950X), and regional proximity for competitive hit registration.",
+      "pitfalls": [
+        "Ping and jitter matter 10x more than RAM in CS2 — choose a host with a PoP directly in your players' metro (DatHost offers 26+ regions).",
+        "Do not forget your Steam Game Server Login Token (GSLT); CS2 servers refuse public connections without a valid token.",
+        "Workshop maps and CounterStrikeSharp / MatchZy plugins require reliable SteamCMD updates after frequent Valve patches."
+      ]
+    },
+    {
+      "slug": "7-days-to-die-server-hosting",
+      "shortSlug": "7-days-to-die",
+      "name": "7 Days to Die",
+      "subtitle": "1.0 Voxel Zombie Survival & Overhaul Mods (Darkness Falls)",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 6,
+      "ramPerPlayerMb": 350,
+      "lightModMultiplier": 1.3,
+      "heavyModMultiplier": 1.75,
+      "recommendedCpuGhz": "4.5+ GHz single-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 8,
+      "maxRecommendedPlayers": 32,
+      "bandwidthPerPlayerKbps": 240,
+      "defaultPort": "26900 (TCP/UDP)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "shockbyte",
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "bisecthosting",
+        "apex-hosting",
+        "nodecraft",
+        "zap-hosting"
+      ],
+      "summary": "7 Days to Die combines fully destructible voxel worlds with massive Blood Moon horde pathfinding — requiring 8–12 GB RAM for 8K/10K maps and 16 GB for Darkness Falls or Undead Legacy.",
+      "pitfalls": [
+        "Map size dictates baseline memory: a 10K RWG map uses nearly double the RAM of a 6K map on boot.",
+        "Blood Moon horde nights spike CPU usage when 64+ zombie AI pathfinding loops run simultaneously across separate player bases.",
+        "Overhaul mods like Darkness Falls require custom server files and at least 12–16 GB RAM."
+      ]
+    },
+    {
+      "slug": "project-zomboid-server-hosting",
+      "shortSlug": "project-zomboid",
+      "name": "Project Zomboid",
+      "subtitle": "Build 41/42 Isometric Zombie Sandbox & Workshop Mod Collections",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 3,
+      "ramPerPlayerMb": 280,
+      "lightModMultiplier": 1.35,
+      "heavyModMultiplier": 1.9,
+      "recommendedCpuGhz": "4.3+ GHz single-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 10,
+      "maxRecommendedPlayers": 32,
+      "bandwidthPerPlayerKbps": 220,
+      "defaultPort": "16261–16262 (UDP)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "shockbyte",
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "bisecthosting",
+        "apex-hosting",
+        "nodecraft",
+        "zap-hosting"
+      ],
+      "summary": "Project Zomboid runs on Java (JVM) and tracks tens of thousands of zombies plus vehicle chunks — 6–8 GB covers Vanilla, while 200+ Steam Workshop map/car mods easily need 12–16 GB.",
+      "pitfalls": [
+        "Adding 150+ Workshop mods (Brita's Weapons, Raven Creek, custom vehicles) doubles JVM heap usage and breaks saves when mod IDs load out of order.",
+        "Players driving fast in separate cities load huge cell grids simultaneously, causing rubber-banding if RAM or single-thread CPU is starved.",
+        "Always verify both UDP ports 16261 and 16262 are open on custom KVM/VPS installs."
+      ]
+    },
+    {
+      "slug": "v-rising-server-hosting",
+      "shortSlug": "v-rising",
+      "name": "V Rising",
+      "subtitle": "Vampire Castle Survival & PvP Raid Servers",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 6,
+      "ramPerPlayerMb": 240,
+      "lightModMultiplier": 1.2,
+      "heavyModMultiplier": 1.5,
+      "recommendedCpuGhz": "4.4+ GHz single-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 12,
+      "maxRecommendedPlayers": 40,
+      "bandwidthPerPlayerKbps": 230,
+      "defaultPort": "9876–9877 (UDP)",
+      "supportedHostSlugs": [
+        "gportal",
+        "dathost",
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "shockbyte",
+        "nitrado",
+        "pingperfect",
+        "bisecthosting",
+        "apex-hosting",
+        "nodecraft",
+        "zap-hosting"
+      ],
+      "summary": "V Rising servers run an active open world full of roaming V Blood bosses and multi-floor player castles, performing best on 8–12 GB RAM and low-latency nodes for skillshot PvP.",
+      "pitfalls": [
+        "Large multi-story castles with hundreds of servants and production stations steadily raise server memory and frame times across a wipe.",
+        "V Rising dedicated servers are Windows-native (Linux hosts run them via Wine/Proton), so proven pre-configured hosts save hours of setup.",
+        "PvP weekend raid windows demand stable tick rates — avoid heavily oversubscribed budget Xeon tiers for 20+ player PvP servers."
+      ]
+    },
+    {
+      "slug": "core-keeper-server-hosting",
+      "shortSlug": "core-keeper",
+      "name": "Core Keeper",
+      "subtitle": "8-Player Underground Sandbox & Automated Drill Bases",
+      "genre": "Sandbox & Factory",
+      "baseRamGb": 2,
+      "ramPerPlayerMb": 150,
+      "lightModMultiplier": 1.2,
+      "heavyModMultiplier": 1.45,
+      "recommendedCpuGhz": "4.0+ GHz single-thread",
+      "cpuSensitivity": "Moderate",
+      "defaultPlayers": 8,
+      "maxRecommendedPlayers": 16,
+      "bandwidthPerPlayerKbps": 140,
+      "defaultPort": "27015 (UDP / Game ID)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "shockbyte",
+        "hostinger-game-panel",
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "bisecthosting",
+        "apex-hosting",
+        "nodecraft"
+      ],
+      "summary": "Core Keeper is remarkably light on hardware: a 4 GB RAM server handles a full 8-player co-op campaign including automated conveyor smelters and boss arenas.",
+      "pitfalls": [
+        "Core Keeper uses a generated Game ID rather than a raw IP:Port for joining; check your host's console log after first boot to copy the Game ID.",
+        "Over-buying a 12 GB plan wastes money on Core Keeper — 4 GB covers nearly every 8-player world comfortably.",
+        "World backups are essential before major biome updates or mod.io experiments."
+      ]
+    },
+    {
+      "slug": "factorio-server-hosting",
+      "shortSlug": "factorio",
+      "name": "Factorio",
+      "subtitle": "Space Age Megabase Multiplayer & 60 UPS Simulation",
+      "genre": "Sandbox & Factory",
+      "baseRamGb": 2,
+      "ramPerPlayerMb": 120,
+      "lightModMultiplier": 1.35,
+      "heavyModMultiplier": 1.85,
+      "recommendedCpuGhz": "5.0+ GHz single-thread (high L3 cache)",
+      "cpuSensitivity": "Extreme",
+      "defaultPlayers": 8,
+      "maxRecommendedPlayers": 32,
+      "bandwidthPerPlayerKbps": 200,
+      "defaultPort": "34197 (UDP)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "shockbyte",
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "bisecthosting",
+        "apex-hosting",
+        "nodecraft",
+        "zap-hosting"
+      ],
+      "summary": "Factorio's deterministic lockstep engine requires minimal RAM (4–8 GB even on Space Age multi-planet saves) but lives and dies by single-thread CPU clock and memory latency to sustain 60 UPS.",
+      "pitfalls": [
+        "Every connected client simulates the entire factory in lockstep; if the server drops below 60 UPS or a player has high upload latency during map downloads, everyone feels it.",
+        "Space Age multi-surface factories and overhaul mods (Space Exploration, Krastorio 2, Pyanodons) increase save file download size — fast NVMe + 1 Gbps uplink prevents join timeouts.",
+        "Choose high-clock Ryzen 7000 nodes (SparkedHost Enterprise, GravelHost Ultra, Nodecraft) over older Xeon cores."
+      ]
+    },
+    {
+      "slug": "conan-exiles-server-hosting",
+      "shortSlug": "conan-exiles",
+      "name": "Conan Exiles",
+      "subtitle": "Exiled Lands, Isle of Siptah & Heavy Modded RP Servers",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 6,
+      "ramPerPlayerMb": 260,
+      "lightModMultiplier": 1.3,
+      "heavyModMultiplier": 1.75,
+      "recommendedCpuGhz": "4.4+ GHz single-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 16,
+      "maxRecommendedPlayers": 40,
+      "bandwidthPerPlayerKbps": 250,
+      "defaultPort": "7777–7778 (UDP) / 27015 (Query)",
+      "supportedHostSlugs": [
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "hostinger-game-panel",
+        "gravelhost",
+        "sparkedhost",
+        "shockbyte",
+        "bisecthosting",
+        "apex-hosting",
+        "zap-hosting"
+      ],
+      "summary": "Conan Exiles RP and PvP servers commonly run 30–60 Steam Workshop mods (Pippi, Emberlight, Age of Calamitous), pushing memory requirements from 8 GB up to 16 GB.",
+      "pitfalls": [
+        "Heavy RP mod lists (40+ mods) balloon startup times and database size (`game.db`) — NVMe SSDs and daily automated restarts are essential.",
+        "Conan Exiles dedicated servers run Windows binaries; Linux hosts rely on Wine, so verify proven Wine stability or pick a Windows-native host like PingPerfect or GPORTAL.",
+        "Mod load order mismatches prevent players from joining; pick a panel with built-in Steam Workshop modlist ordering."
+      ]
+    },
+    {
+      "slug": "dayz-server-hosting",
+      "shortSlug": "dayz",
+      "name": "DayZ",
+      "subtitle": "Chernarus, Livonia, Sakhal & Modded Expansion Servers",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 8,
+      "ramPerPlayerMb": 220,
+      "lightModMultiplier": 1.3,
+      "heavyModMultiplier": 1.75,
+      "recommendedCpuGhz": "4.6+ GHz single-thread",
+      "cpuSensitivity": "Extreme",
+      "defaultPlayers": 24,
+      "maxRecommendedPlayers": 64,
+      "bandwidthPerPlayerKbps": 280,
+      "defaultPort": "2302 (UDP) / 27016 (Query)",
+      "supportedHostSlugs": [
+        "nitrado",
+        "pingperfect",
+        "gportal",
+        "hostinger-game-panel",
+        "zap-hosting",
+        "shockbyte",
+        "bisecthosting"
+      ],
+      "summary": "DayZ servers track massive 225 km² loot economies, AI infected, and vehicles; modded PC servers (DayZ Expansion, Trader, CF, VPPAdminTools) demand 12–16 GB RAM and high single-core frequency.",
+      "pitfalls": [
+        "Console (Xbox/PlayStation) DayZ hosting is locked to Nitrado; PC servers can run on any host including PingPerfect, GPORTAL, or Hostinger KVM.",
+        "Adding 30+ clothing/weapon/helicopter mods raises server memory and causes vehicle desync if CPU single-thread performance dips.",
+        "Always validate XML economy edits (`types.xml`) before restarting — a single broken tag wipes loot spawns."
+      ]
+    },
+    {
+      "slug": "sons-of-the-forest-server-hosting",
+      "shortSlug": "sons-of-the-forest",
+      "name": "Sons of the Forest",
+      "subtitle": "8-Player Co-Op Horror Survival & Base Building",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 4,
+      "ramPerPlayerMb": 250,
+      "lightModMultiplier": 1.2,
+      "heavyModMultiplier": 1.45,
+      "recommendedCpuGhz": "4.2+ GHz single-thread",
+      "cpuSensitivity": "Moderate",
+      "defaultPlayers": 8,
+      "maxRecommendedPlayers": 16,
+      "bandwidthPerPlayerKbps": 210,
+      "defaultPort": "8766 / 27016 / 9700 (UDP)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "gportal",
+        "nitrado",
+        "shockbyte",
+        "pingperfect",
+        "bisecthosting",
+        "apex-hosting",
+        "zap-hosting"
+      ],
+      "summary": "Sons of the Forest dedicated servers comfortably host 8-player co-op squads on 6–8 GB RAM, keeping Kelvin, Virginia, and cannibal patrol AI active 24/7.",
+      "pitfalls": [
+        "Three UDP ports (8766 game, 27016 query, 9700 blob sync) must be open on self-managed VPS setups or the server will not appear in the browser.",
+        "Massive log-cabin fortresses with hundreds of defensive spikes raise memory usage gradually — 8 GB gives safe headroom.",
+        "Verify whether your host runs Windows or Wine cleanly, as patch days occasionally break unmaintained Wine containers."
+      ]
+    },
+    {
+      "slug": "vintage-story-server-hosting",
+      "shortSlug": "vintage-story",
+      "name": "Vintage Story",
+      "subtitle": "Hardcore Voxel Homesteading & ModDB Survival",
+      "genre": "Sandbox & Factory",
+      "baseRamGb": 2.5,
+      "ramPerPlayerMb": 210,
+      "lightModMultiplier": 1.3,
+      "heavyModMultiplier": 1.8,
+      "recommendedCpuGhz": "4.4+ GHz single-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 8,
+      "maxRecommendedPlayers": 32,
+      "bandwidthPerPlayerKbps": 190,
+      "defaultPort": "42420 (TCP/UDP)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "bisecthosting",
+        "pingperfect",
+        "nodecraft",
+        "gportal"
+      ],
+      "summary": "Vintage Story runs natively on .NET/Linux with impressive efficiency compared to Java Minecraft, needing 4–6 GB RAM for Vanilla and 8–12 GB for heavy ModDB collections (Primitive Survival, Better Ruins).",
+      "pitfalls": [
+        "Large world-gen mods like Better Ruins and Rivers spike chunk-generation RAM and CPU hard — pre-generate spawn areas if possible.",
+        "Vintage Story saves grow into multi-gigabyte SQLite databases; ensure fast NVMe storage and generous disk allowances.",
+        "Unlike Minecraft, Vintage Story auto-downloads server mods to connecting clients cleanly from ModDB."
+      ]
+    },
+    {
+      "slug": "foundry-server-hosting",
+      "shortSlug": "foundry",
+      "name": "Foundry",
+      "subtitle": "Voxel Factory Automation Co-Op Dedicated Server",
+      "genre": "Sandbox & Factory",
+      "baseRamGb": 4,
+      "ramPerPlayerMb": 320,
+      "lightModMultiplier": 1.2,
+      "heavyModMultiplier": 1.5,
+      "recommendedCpuGhz": "4.4+ GHz single-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 6,
+      "maxRecommendedPlayers": 16,
+      "bandwidthPerPlayerKbps": 240,
+      "defaultPort": "3724 (UDP) / 27015 (Query)",
+      "supportedHostSlugs": [
+        "hostinger-game-panel",
+        "gravelhost",
+        "sparkedhost",
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "bisecthosting",
+        "shockbyte"
+      ],
+      "summary": "Foundry blends infinite voxel terrain with Satisfactory-style assembly lines; 6–8 GB RAM covers early co-op factories while sprawling late-game robotics plants benefit from 12 GB RAM.",
+      "pitfalls": [
+        "Underground blast-mining + multi-level conveyor towers steadily increase voxel delta save size — NVMe storage keeps autosaves quick.",
+        "Check SteamCMD auto-update support since Early Access patches ship frequently.",
+        "High single-thread Ryzen CPUs keep factory tick rates smooth as machine counts climb into the thousands."
+      ]
+    },
+    {
+      "slug": "soulmask-server-hosting",
+      "shortSlug": "soulmask",
+      "name": "Soulmask",
+      "subtitle": "Tribal Sandbox Survival & NPC Automation Server",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 8,
+      "ramPerPlayerMb": 360,
+      "lightModMultiplier": 1.2,
+      "heavyModMultiplier": 1.5,
+      "recommendedCpuGhz": "4.5+ GHz (4+ threads)",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 12,
+      "maxRecommendedPlayers": 50,
+      "bandwidthPerPlayerKbps": 280,
+      "defaultPort": "8777 (UDP) / 27015 (Query)",
+      "supportedHostSlugs": [
+        "hostinger-game-panel",
+        "gravelhost",
+        "sparkedhost",
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "bisecthosting",
+        "shockbyte",
+        "apex-hosting",
+        "zap-hosting"
+      ],
+      "summary": "Soulmask simulates entire tribes of automated NPC workers per player clan, making its memory profile close to Palworld — plan 12–16 GB RAM for active 8–20 player tribes.",
+      "pitfalls": [
+        "Tribesman AI automation consumes CPU and RAM continuously even while human players are offline unless decay/sleep rules are tuned.",
+        "Do not attempt a 16+ player tribe server on 8 GB RAM; start at 12–16 GB to avoid mid-raid crashes.",
+        "Verify echo/admin console (`GM` password) configuration before opening the server publicly."
+      ]
+    },
+    {
+      "slug": "abiotic-factor-server-hosting",
+      "shortSlug": "abiotic-factor",
+      "name": "Abiotic Factor",
+      "subtitle": "6–12 Player Co-Op Sci-Fi Facility Survival",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 4,
+      "ramPerPlayerMb": 280,
+      "lightModMultiplier": 1.15,
+      "heavyModMultiplier": 1.35,
+      "recommendedCpuGhz": "4.2+ GHz single-thread",
+      "cpuSensitivity": "Moderate",
+      "defaultPlayers": 6,
+      "maxRecommendedPlayers": 16,
+      "bandwidthPerPlayerKbps": 210,
+      "defaultPort": "7777 (UDP) / 27015 (Query)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "dathost",
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "bisecthosting",
+        "shockbyte",
+        "apex-hosting"
+      ],
+      "summary": "Abiotic Factor is built for tight 4–6 player sci-fi co-op groups (configurable up to 12+), running cleanly on 6–8 GB RAM with fast NVMe saves.",
+      "pitfalls": [
+        "Ensure `MaxServerPlayers` is customized in startup flags if your group exceeds the default 6-player co-op cap.",
+        "Because saves progress across interconnected GATE facility sectors, keep automated daily backups turned on before major content updates.",
+        "6–8 GB RAM gives plenty of headroom without paying for oversized 16 GB survival tiers."
+      ]
+    },
+    {
+      "slug": "grounded-server-hosting",
+      "shortSlug": "grounded",
+      "name": "Grounded",
+      "subtitle": "Backyard Co-Op Survival & Shared World Hosting",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 3,
+      "ramPerPlayerMb": 220,
+      "lightModMultiplier": 1.15,
+      "heavyModMultiplier": 1.35,
+      "recommendedCpuGhz": "4.0+ GHz single-thread",
+      "cpuSensitivity": "Moderate",
+      "defaultPlayers": 4,
+      "maxRecommendedPlayers": 8,
+      "bandwidthPerPlayerKbps": 180,
+      "defaultPort": "7777 (UDP / Crossplay Lobby)",
+      "supportedHostSlugs": [
+        "hostinger-game-panel",
+        "pingperfect",
+        "gportal",
+        "nitrado",
+        "bisecthosting",
+        "shockbyte"
+      ],
+      "summary": "Grounded supports 4-player co-op natively via Obsidian Shared Worlds, while dedicated/managed backyard instances for always-on PC/sandbox communities need only 4–6 GB RAM.",
+      "pitfalls": [
+        "Standard 4-player Xbox/PC groups can use Obsidian's built-in Shared Worlds for free — rent a dedicated instance only if you want 24/7 always-on uptime, custom backups, or modded PC lobbies.",
+        "Verify game version parity across Steam, Xbox Game Pass, and console clients before inviting friends.",
+        "4–6 GB RAM is ample; avoid overspending on 12–16 GB packages."
+      ]
+    },
+    {
+      "slug": "arma-3-server-hosting",
+      "shortSlug": "arma-3",
+      "name": "Arma 3",
+      "subtitle": "MilSim Operations, ACE3, Antistasi & Headless Client Hosting",
+      "genre": "FPS & Tactical",
+      "baseRamGb": 4,
+      "ramPerPlayerMb": 190,
+      "lightModMultiplier": 1.35,
+      "heavyModMultiplier": 1.85,
+      "recommendedCpuGhz": "5.0+ GHz single-thread",
+      "cpuSensitivity": "Extreme",
+      "defaultPlayers": 24,
+      "maxRecommendedPlayers": 64,
+      "bandwidthPerPlayerKbps": 260,
+      "defaultPort": "2302–2306 (UDP)",
+      "supportedHostSlugs": [
+        "pingperfect",
+        "hostinger-game-panel",
+        "gportal",
+        "nitrado",
+        "zap-hosting",
+        "shockbyte"
+      ],
+      "summary": "Arma 3 MilSim ops (ACE3, RHS, CUP, Antistasi) are legendary single-thread CPU bottlenecks — 8–12 GB RAM suffices for memory, while 5.0 GHz+ CPU clock and Headless Clients determine server FPS.",
+      "pitfalls": [
+        "Arma 3 AI calculations choke a single CPU core; running 1–2 Headless Clients (HC) on extra cores is the single biggest performance upgrade for 24+ player ops.",
+        "MilSim modpacks (RHS + CUP + ACE3 + TFAR) frequently exceed 50–80 GB of disk space — check NVMe disk quotas before ordering.",
+        "TeamSpeak 3 / TFAR or ACRE2 voice setups require a separate low-latency voice server or extra container."
+      ]
+    },
+    {
+      "slug": "garrys-mod-server-hosting",
+      "shortSlug": "garrys-mod",
+      "name": "Garry's Mod",
+      "subtitle": "DarkRP, TTT, Prop Hunt & Sandbox Workshop Addons",
+      "genre": "Roleplay & Open World",
+      "baseRamGb": 2,
+      "ramPerPlayerMb": 140,
+      "lightModMultiplier": 1.35,
+      "heavyModMultiplier": 1.9,
+      "recommendedCpuGhz": "4.6+ GHz single-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 24,
+      "maxRecommendedPlayers": 64,
+      "bandwidthPerPlayerKbps": 220,
+      "defaultPort": "27015 (TCP/UDP)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "shockbyte",
+        "pingperfect",
+        "gportal",
+        "nitrado",
+        "zap-hosting",
+        "bisecthosting",
+        "nodecraft"
+      ],
+      "summary": "Garry's Mod (Source Engine) uses modest base RAM (4–8 GB) even at 32–64 players, but DarkRP addons and physics props heavily tax single-thread CPU and FastDL bandwidth.",
+      "pitfalls": [
+        "Unoptimized DarkRP Workshop collections (100+ addons) create long join times unless you configure Steam Workshop collection syncing + FastDL properly.",
+        "Source Engine physics calculations run on one primary thread — high single-core clock speed stops prop-spam lag spikes.",
+        "Always enable the `x86-64` Chromium branch for modern addons and stability above 4 GB RAM."
+      ]
+    },
+    {
+      "slug": "gta-6-server-hosting",
+      "shortSlug": "gta-6",
+      "name": "GTA 6 Online & RP",
+      "subtitle": "Next-Gen Cfx.re Roleplay Hardware & Launch Planning Guide",
+      "genre": "Roleplay & Open World",
+      "baseRamGb": 6,
+      "ramPerPlayerMb": 120,
+      "lightModMultiplier": 1.4,
+      "heavyModMultiplier": 2.3,
+      "recommendedCpuGhz": "5.0+ GHz single-thread (Ryzen 7000/9000)",
+      "cpuSensitivity": "Extreme",
+      "defaultPlayers": 32,
+      "maxRecommendedPlayers": 256,
+      "bandwidthPerPlayerKbps": 280,
+      "defaultPort": "30120 (TCP/UDP, Cfx.re benchmark)",
+      "supportedHostSlugs": [
+        "zap-hosting",
+        "hostinger-game-panel",
+        "gravelhost",
+        "sparkedhost",
+        "pingperfect",
+        "shockbyte",
+        "bisecthosting"
+      ],
+      "summary": "Rockstar Games acquired Cfx.re (the creators of FiveM and RedM), signaling official support for creator-run roleplay ecosystems — though standalone GTA 6 dedicated RP binaries are not yet live. Hardware budgets below are transparently benchmarked from high-density FiveM/Cfx.re OneSync workloads with next-gen asset headroom.",
+      "pitfalls": [
+        "Avoid hosts selling 'pre-order GTA 6 slots' with locked legacy Xeon specs — official Cfx.re GTA 6 dedicated server binaries and licensing terms have not been published yet.",
+        "Based on FiveM OneSync Infinity telemetry, high-population RP servers bottleneck on single-thread script tick time (Lua/JS/C#) and MariaDB/MySQL query latency long before running out of RAM.",
+        "Custom Leonida/Vice City MLO interiors, high-poly vehicle packs, and voice proxying will push client streaming egress sharply upward — plan on unmetered 1 Gbps+ uplinks and L7 game DDoS filtering."
+      ]
+    },
+    {
+      "slug": "redm-server-hosting",
+      "shortSlug": "redm",
+      "name": "RedM (RDR2 RP)",
+      "subtitle": "Red Dead Redemption 2 Roleplay (VORP, RSG & txAdmin)",
+      "genre": "Roleplay & Open World",
+      "baseRamGb": 4,
+      "ramPerPlayerMb": 95,
+      "lightModMultiplier": 1.35,
+      "heavyModMultiplier": 2.1,
+      "recommendedCpuGhz": "4.6+ GHz single-thread",
+      "cpuSensitivity": "Extreme",
+      "defaultPlayers": 32,
+      "maxRecommendedPlayers": 128,
+      "bandwidthPerPlayerKbps": 240,
+      "defaultPort": "30120 (TCP/UDP)",
+      "supportedHostSlugs": [
+        "zap-hosting",
+        "gravelhost",
+        "hostinger-game-panel",
+        "sparkedhost",
+        "pingperfect",
+        "shockbyte",
+        "bisecthosting"
+      ],
+      "summary": "RedM powers custom Red Dead Redemption 2 roleplay servers on the Cfx.re framework using VORP Core or RSG Core; RAM stays lean at 6–12 GB for 32–64 players, but high single-thread CPU clocks and fast MariaDB storage are essential to prevent horse, NPC, and inventory desync.",
+      "pitfalls": [
+        "RedM OneSync suffers from NPC/wildlife entity pool saturation when poorly written VORP/RSG scripts leak entities — profile resmon tick times weekly.",
+        "External MariaDB/MySQL databases running on a different datacenter from your RedM node cause severe inventory and banking lag; always co-locate DB and server.",
+        "Hosts with weak UDP DDoS scrubbing leave public 64–128 slot western RP servers vulnerable to targeted connection drops during peak story events."
+      ]
+    },
+    {
+      "slug": "farming-simulator-25-server-hosting",
+      "shortSlug": "farming-simulator-25",
+      "name": "Farming Simulator 25",
+      "subtitle": "GIANTS Engine 10 Crossplay Co-Op & ModHub Dedicated Servers",
+      "genre": "Sandbox & Factory",
+      "baseRamGb": 3.5,
+      "ramPerPlayerMb": 180,
+      "lightModMultiplier": 1.3,
+      "heavyModMultiplier": 1.85,
+      "recommendedCpuGhz": "4.0+ GHz single-thread",
+      "cpuSensitivity": "Moderate",
+      "defaultPlayers": 8,
+      "maxRecommendedPlayers": 16,
+      "bandwidthPerPlayerKbps": 210,
+      "defaultPort": "10823 (TCP/UDP) + 8080 Web",
+      "supportedHostSlugs": [
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "shockbyte",
+        "bisecthosting",
+        "zap-hosting",
+        "hostinger-game-panel"
+      ],
+      "summary": "Farming Simulator 25 runs GIANTS Engine 10 with ground deformation, rice paddies, and AI helpers; dedicated servers are capped at 16 concurrent players and consume 4–8 GB RAM, but heavy ModHub equipment packs quickly fill disk quotas.",
+      "pitfalls": [
+        "Console crossplay (PS5 & Xbox Series X|S) requires strictly console-certified ModHub mods — uploading a single PC-only script mod silently hides the server from console browsers.",
+        "Mod storage space (often 10–25 GB on starter plans) becomes the real bottleneck before RAM when communities add 4x maps and dozens of tractor packs.",
+        "Self-hosting FS25 on a generic VPS requires buying a separate Farming Simulator 25 game license exclusively for the dedicated server binary — managed RSPs include the server license."
+      ]
+    },
+    {
+      "slug": "dune-awakening-server-hosting",
+      "shortSlug": "dune-awakening",
+      "name": "Dune: Awakening",
+      "subtitle": "Funcom Unreal Engine 5 Arrakis Private Worlds & Sietches",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 8,
+      "ramPerPlayerMb": 280,
+      "lightModMultiplier": 1.25,
+      "heavyModMultiplier": 1.75,
+      "recommendedCpuGhz": "4.6+ GHz multi-core Ryzen",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 16,
+      "maxRecommendedPlayers": 40,
+      "bandwidthPerPlayerKbps": 260,
+      "defaultPort": "7777 (UDP) / 27015 (Query)",
+      "supportedHostSlugs": [
+        "gportal",
+        "nitrado",
+        "bisecthosting",
+        "pingperfect",
+        "hostinger-game-panel",
+        "shockbyte",
+        "zap-hosting"
+      ],
+      "summary": "Dune: Awakening combines large-scale Arrakis survival crafting, ornithopters, and Coriolis storm map resets on Unreal Engine 5; private Hagga Basin sietches require 12–16 GB RAM and fast NVMe storage to sustain base-building and spice-harvest combat.",
+      "pitfalls": [
+        "Official private sietches link into shared regional Deep Desert and Social Hub clusters — verify your host's region matches your guild's cluster before deploying.",
+        "Unreal Engine 5 survival builds spike heavily in memory during sandstorm events and multi-guild ornithopter raids; running under 12 GB invites OOM restarts.",
+        "Slot-billed plans for 24–40 player guilds cost noticeably more per month than flat 16–32 GB RAM containers when hosting large private sietches."
+      ]
+    },
+    {
+      "slug": "minecraft-bedrock-server-hosting",
+      "shortSlug": "minecraft-bedrock",
+      "name": "Minecraft Bedrock",
+      "subtitle": "C++ Crossplay Dedicated Server (Xbox, PlayStation, Switch, Mobile & PC)",
+      "genre": "Sandbox & Factory",
+      "baseRamGb": 1,
+      "ramPerPlayerMb": 110,
+      "lightModMultiplier": 1.25,
+      "heavyModMultiplier": 1.75,
+      "recommendedCpuGhz": "4.2+ GHz multi-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 10,
+      "maxRecommendedPlayers": 50,
+      "bandwidthPerPlayerKbps": 140,
+      "defaultPort": "19132 (UDP IPv4) / 19133 (IPv6)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "shockbyte",
+        "hostinger-game-panel",
+        "bisecthosting",
+        "apex-hosting",
+        "nodecraft",
+        "nitrado",
+        "gportal",
+        "pingperfect"
+      ],
+      "summary": "Minecraft Bedrock Dedicated Server (BDS) is written in native C++ without Java JVM overhead, cutting idle memory roughly in half compared to Java Edition while enabling seamless crossplay across Windows, iOS, Android, Xbox, PlayStation, and Switch over UDP 19132.",
+      "pitfalls": [
+        "Bedrock uses UDP port 19132 (not Java's TCP 25565) — forgetting to open UDP or leaving strict NAT enabled causes endless 'Unable to connect to world' errors.",
+        "Xbox, PlayStation, and Nintendo Switch players cannot type arbitrary IP addresses natively without BedrockConnect DNS or a GeyserMC/Proxy bridge.",
+        "Aggressive `view-distance` (above 16 chunks) and `tick-distance` (above 6) multiply chunk memory exponentially even on C++ Bedrock servers."
+      ]
+    },
+    {
+      "slug": "space-engineers-server-hosting",
+      "shortSlug": "space-engineers",
+      "name": "Space Engineers",
+      "subtitle": "Havok Physics Grids, Torch Server & Voxel Planets",
+      "genre": "Sandbox & Factory",
+      "baseRamGb": 4.5,
+      "ramPerPlayerMb": 320,
+      "lightModMultiplier": 1.35,
+      "heavyModMultiplier": 2.15,
+      "recommendedCpuGhz": "4.8+ GHz single-thread",
+      "cpuSensitivity": "Extreme",
+      "defaultPlayers": 10,
+      "maxRecommendedPlayers": 32,
+      "bandwidthPerPlayerKbps": 290,
+      "defaultPort": "27016 (UDP)",
+      "supportedHostSlugs": [
+        "hostinger-game-panel",
+        "pingperfect",
+        "gportal",
+        "nitrado",
+        "bisecthosting",
+        "shockbyte",
+        "zap-hosting",
+        "sparkedhost"
+      ],
+      "summary": "Space Engineers simulates deformable voxel planets, multi-grid ships, pistons, and rotors in Havok physics on one dominant simulation thread — holding 1.00 SimSpeed with 10+ engineers requires 8–16 GB RAM, Torch cleanup plugins, and a 4.8+ GHz Ryzen CPU.",
+      "pitfalls": [
+        "SimSpeed collapses below 0.50 on budget Xeon nodes once players deploy large drills, sub-grids, or WeaponCore/MES NPC encounter mods — prioritize single-thread CPU clock over raw core count.",
+        "Uncontrolled PCU limits and abandoned floating debris inflate save files past 1 GB and stall auto-saves; run Torch with Essentials/Concealment cleanup plugins.",
+        "Space Engineers dedicated server is natively Windows/.NET — verify your host runs native Windows nodes or tested Wine/Proton containers with full Torch plugin support."
+      ]
+    },
+    {
+      "slug": "squad-server-hosting",
+      "shortSlug": "squad",
+      "name": "Squad",
+      "subtitle": "100-Player Combined-Arms Tactical MilSim (UE4 Dedicated)",
+      "genre": "FPS & Tactical",
+      "baseRamGb": 6,
+      "ramPerPlayerMb": 110,
+      "lightModMultiplier": 1.25,
+      "heavyModMultiplier": 1.65,
+      "recommendedCpuGhz": "5.0+ GHz single-thread",
+      "cpuSensitivity": "Extreme",
+      "defaultPlayers": 50,
+      "maxRecommendedPlayers": 100,
+      "bandwidthPerPlayerKbps": 320,
+      "defaultPort": "7787 (UDP) / 27165 (Query)",
+      "supportedHostSlugs": [
+        "hostinger-game-panel",
+        "pingperfect",
+        "gportal",
+        "nitrado",
+        "zap-hosting",
+        "sparkedhost"
+      ],
+      "summary": "Squad runs 50v50 combined-arms battles with armored vehicles, helicopters, and HAB logistics on a single main Unreal Engine 4 game thread — maintaining stable 35–50 TPS at 100 players demands top-bin 5.0+ GHz Ryzen CPUs and 16–24 GB RAM.",
+      "pitfalls": [
+        "To appear in Squad's public Licensed Server browser (rather than Custom Servers), your clan must meet Offworld Industries' (OWI) official hosting license requirements and minimum hardware specs.",
+        "Overhaul mods like Global Escalation or Galactic Contention push memory usage past 16 GB during map transitions and increase client join times if NVMe I/O is throttled.",
+        "Low-clock shared vCPU plans drop below 20 TPS once 80+ players fight over a single cap zone, causing helicopter rubber-banding and missed hit registration."
+      ]
+    },
+    {
+      "slug": "hell-let-loose-server-hosting",
+      "shortSlug": "hell-let-loose",
+      "name": "Hell Let Loose",
+      "subtitle": "50v50 WWII Combined-Arms Official RSP & CRCON Hosting",
+      "genre": "FPS & Tactical",
+      "baseRamGb": 6,
+      "ramPerPlayerMb": 95,
+      "lightModMultiplier": 1.15,
+      "heavyModMultiplier": 1.35,
+      "recommendedCpuGhz": "4.6+ GHz high-clock",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 50,
+      "maxRecommendedPlayers": 100,
+      "bandwidthPerPlayerKbps": 280,
+      "defaultPort": "7777 (UDP) / 27015 (Query)",
+      "supportedHostSlugs": [
+        "gportal",
+        "nitrado",
+        "pingperfect",
+        "dathost",
+        "zap-hosting"
+      ],
+      "summary": "Hell Let Loose restricts dedicated server binaries to approved Rental Server Providers (RSPs) for 100-player WWII warfare; clans budget around 100-slot monthly tiers (~$65–$105/mo) plus a lightweight VPS or add-on for Community RCON (CRCON) automation.",
+      "pitfalls": [
+        "Team17 does not distribute public self-hostable Hell Let Loose server files — you must rent from an authorized RSP (such as GPORTAL, Nitrado, PingPerfect, or DatHost) to appear in the server browser.",
+        "Managing VIP queues, seeding rules, and auto-moderation practically requires Community RCON (CRCON); check whether your RSP includes CRCON hosting or if you need a $5/mo Docker VPS alongside it.",
+        "Console (Xbox/PS5) and PC Steam/Epic servers run on separate matchmaking pools — verify your platform selection before paying for a 100-slot contract."
+      ]
+    },
+    {
+      "slug": "scum-server-hosting",
+      "shortSlug": "scum",
+      "name": "SCUM",
+      "subtitle": "225 km² Open-World Survival, Mechs & Base Building",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 6,
+      "ramPerPlayerMb": 180,
+      "lightModMultiplier": 1.2,
+      "heavyModMultiplier": 1.55,
+      "recommendedCpuGhz": "4.6+ GHz single-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 20,
+      "maxRecommendedPlayers": 64,
+      "bandwidthPerPlayerKbps": 270,
+      "defaultPort": "7042 (UDP) / 7043 (Query)",
+      "supportedHostSlugs": [
+        "pingperfect",
+        "gportal",
+        "nitrado",
+        "zap-hosting",
+        "hostinger-game-panel",
+        "shockbyte"
+      ],
+      "summary": "SCUM tracks complex metabolism, 225 km² of loot containers, sentry mechs, vehicles, and large player compounds on Unreal Engine; smooth 20–64 player PvP/PvE servers need 12–16 GB RAM, fast NVMe writes, and scheduled restarts.",
+      "pitfalls": [
+        "Turning loot multipliers above 3x and cranking puppet/zombie spawn caps causes rapid server FPS collapse during bunker raids.",
+        "High-population 64-slot PvP servers accumulate thousands of base-building elements and chest inventories — schedule automated restarts every 6–12 hours to clear memory fragmentation.",
+        "Verify whether your chosen host supports custom Discord bot webhooks and FTP/JSON editing for `ServerSettings.ini` and `EconomyOverride.json`."
+      ]
+    },
+    {
+      "slug": "assetto-corsa-server-hosting",
+      "shortSlug": "assetto-corsa",
+      "name": "Assetto Corsa",
+      "subtitle": "AssettoServer, Content Manager, SRP Traffic & League Racing",
+      "genre": "Roleplay & Open World",
+      "baseRamGb": 1.5,
+      "ramPerPlayerMb": 85,
+      "lightModMultiplier": 1.35,
+      "heavyModMultiplier": 1.9,
+      "recommendedCpuGhz": "4.2+ GHz low-jitter",
+      "cpuSensitivity": "Moderate",
+      "defaultPlayers": 16,
+      "maxRecommendedPlayers": 48,
+      "bandwidthPerPlayerKbps": 220,
+      "defaultPort": "9600 (TCP/UDP) / 8081 (HTTP)",
+      "supportedHostSlugs": [
+        "hostinger-game-panel",
+        "zap-hosting",
+        "pingperfect",
+        "gportal",
+        "nitrado",
+        "sparkedhost",
+        "gravelhost"
+      ],
+      "summary": "Assetto Corsa dedicated servers (including modern AssettoServer for Shutoko Revival Project AI traffic and No Hesi cruising) have a light 2–6 GB RAM footprint, making network jitter, CSP/ExtraFX support, and clean Content Manager integration the primary hosting criteria.",
+      "pitfalls": [
+        "Running Shutoko Revival Project (SRP) or No Hesi dense AI highway traffic requires replacing the legacy Kunos `acServer` binary with open-source `AssettoServer` (.NET) and Custom Shaders Patch (CSP) plugins.",
+        "High packet jitter ruins wheel-to-wheel braking zones even at 30 ms average ping — pick a datacenter close to your league drivers with clean routing and low CPU steal.",
+        "Both TCP and UDP port 9600 plus HTTP port 8081 must be open for Content Manager server browser discovery and live timing panels (Emperor Servers / sTracker)."
+      ]
+    },
+    {
+      "slug": "beammp-server-hosting",
+      "shortSlug": "beammp",
+      "name": "BeamMP (BeamNG)",
+      "subtitle": "BeamNG.drive Multiplayer Soft-Body Physics & Modded Cruising",
+      "genre": "Sandbox & Factory",
+      "baseRamGb": 1.5,
+      "ramPerPlayerMb": 90,
+      "lightModMultiplier": 1.4,
+      "heavyModMultiplier": 2,
+      "recommendedCpuGhz": "4.0+ GHz low-latency",
+      "cpuSensitivity": "Moderate",
+      "defaultPlayers": 10,
+      "maxRecommendedPlayers": 32,
+      "bandwidthPerPlayerKbps": 350,
+      "defaultPort": "30814 (TCP/UDP)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "zap-hosting",
+        "pingperfect",
+        "bisecthosting",
+        "shockbyte"
+      ],
+      "summary": "BeamMP offloads BeamNG.drive's soft-body vehicle physics to each player's PC while the server relays vehicle states and serves zipped mod packs — keeping server RAM low (2–6 GB) while making fast NVMe storage and high upload bandwidth the real bottleneck.",
+      "pitfalls": [
+        "Every joining player downloads your entire `Resources/Client` mod folder directly from the BeamMP server — dumping 3 GB of unoptimized car mods causes 10-minute join stalls and saturates slow host uplinks.",
+        "Forgetting to paste a valid BeamMP AuthKey from `keymaster.beammp.com` into `ServerConfig.toml` prevents the server from registering on the public multiplayer list.",
+        "Capping `MaxCars` per player (typically 1–2 vehicles) prevents griefers from spawning 10 buses and tanking everyone's client FPS."
+      ]
+    },
+    {
+      "slug": "unturned-server-hosting",
+      "shortSlug": "unturned",
+      "name": "Unturned",
+      "subtitle": "Unity Zombie Survival, RocketMod / OpenMod & Workshop Maps",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 2,
+      "ramPerPlayerMb": 110,
+      "lightModMultiplier": 1.3,
+      "heavyModMultiplier": 1.85,
+      "recommendedCpuGhz": "4.2+ GHz single-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 16,
+      "maxRecommendedPlayers": 48,
+      "bandwidthPerPlayerKbps": 170,
+      "defaultPort": "27015–27017 (UDP)",
+      "supportedHostSlugs": [
+        "gravelhost",
+        "sparkedhost",
+        "shockbyte",
+        "hostinger-game-panel",
+        "bisecthosting",
+        "pingperfect",
+        "zap-hosting",
+        "nodecraft",
+        "gportal"
+      ],
+      "summary": "Unturned runs lightweight Unity dedicated servers where vanilla survival needs just 4 GB RAM, while popular 24–48 slot RP/PvP communities stacked with RocketMod, OpenMod, and large Steam Workshop maps (Arid, Elver, Kuwait) scale into 6–10 GB RAM.",
+      "pitfalls": [
+        "Unturned binds three consecutive UDP ports (GamePort, +1 Query, +2 Steam Auth) — missing the +1/+2 port range hides your server from the in-game browser.",
+        "You must configure a Steam Game Server Login Token (GSLT) in `Config.json` for public listing and reliable Steam Workshop mod auto-downloads.",
+        "Legacy RocketMod plugins that synchronously hit external MySQL databases freeze the main Unity thread; prefer async OpenMod plugins with local DB co-location."
+      ]
+    },
+    {
+      "slug": "icarus-server-hosting",
+      "shortSlug": "icarus",
+      "name": "Icarus",
+      "subtitle": "UE4 Persistent Open World Prospects (Olympus, Styx & Prometheus)",
+      "genre": "Survival & Crafting",
+      "baseRamGb": 6,
+      "ramPerPlayerMb": 380,
+      "lightModMultiplier": 1.2,
+      "heavyModMultiplier": 1.55,
+      "recommendedCpuGhz": "4.6+ GHz single-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 8,
+      "maxRecommendedPlayers": 16,
+      "bandwidthPerPlayerKbps": 240,
+      "defaultPort": "17777 (UDP) / 27015 (Query)",
+      "supportedHostSlugs": [
+        "hostinger-game-panel",
+        "gportal",
+        "nitrado",
+        "bisecthosting",
+        "pingperfect",
+        "shockbyte",
+        "sparkedhost",
+        "zap-hosting"
+      ],
+      "summary": "Icarus simulates intense storm weather, spreading forest fires, power/water networks, and persistent Open World prospects across Olympus, Styx, and Prometheus; long-running 8-player bases rapidly climb to 12–16 GB RAM and reward high-clock Ryzen CPUs.",
+      "pitfalls": [
+        "Late-game Open World bases with massive electrical grids, water pipelines, and hundreds of tamed mounts heavily tax single-thread UE4 ticks — 8 GB starter plans frequently crash on Prometheus.",
+        "Icarus ships weekly content updates every Thursday/Friday; pick a host with automated SteamCMD update checks and pre-update world backups so patches never corrupt your Prospect JSON.",
+        "Setting `ShutdownIfNotJoinedFor` and `ShutdownIfEmptyFor` properly prevents idle worlds from wasting storm-wear on bases while your squad is offline."
+      ]
+    },
+    {
+      "slug": "eco-server-hosting",
+      "shortSlug": "eco",
+      "name": "Eco",
+      "subtitle": "30-Day Civilization, Player Economy & Simulated Ecosystem Worlds",
+      "genre": "Sandbox & Factory",
+      "baseRamGb": 4,
+      "ramPerPlayerMb": 260,
+      "lightModMultiplier": 1.25,
+      "heavyModMultiplier": 1.75,
+      "recommendedCpuGhz": "4.5+ GHz multi-core",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 16,
+      "maxRecommendedPlayers": 50,
+      "bandwidthPerPlayerKbps": 200,
+      "defaultPort": "3000 (UDP) / 3001 (TCP Web)",
+      "supportedHostSlugs": [
+        "hostinger-game-panel",
+        "pingperfect",
+        "gportal",
+        "nitrado",
+        "bisecthosting",
+        "shockbyte",
+        "nodecraft",
+        "zap-hosting"
+      ],
+      "summary": "Eco simulates an entire living biosphere alongside player-run governments, laws, and store economies over 30-day meteor cycles; memory grows steadily with world size (1–4 km²) and days elapsed, making 12–16 GB RAM and fast NVMe saves essential by week two.",
+      "pitfalls": [
+        "Generating a world larger than 2 km² (e.g. 200×200 chunks) multiplies plant, animal, and pollution tick counts by 4x — keep maps at 1.0–1.4 km² unless you run 16–32 GB RAM on fast Ryzen hardware.",
+        "Eco's built-in Web Server (port 3001 TCP) powers the live economy map, laws, and election voting; make sure your host exposes port 3001 publicly alongside UDP 3000.",
+        "World backups grow quickly over a 30-day cycle and can lock the server briefly during save compression if hosted on shared spinning disks instead of NVMe SSDs."
+      ]
+    },
+    {
+      "slug": "team-fortress-2-server-hosting",
+      "shortSlug": "team-fortress-2",
+      "name": "Team Fortress 2",
+      "subtitle": "64-Bit Source Engine 66-Tick Pubs, MvM & Sourcemod Servers",
+      "genre": "FPS & Tactical",
+      "baseRamGb": 1.5,
+      "ramPerPlayerMb": 65,
+      "lightModMultiplier": 1.25,
+      "heavyModMultiplier": 1.65,
+      "recommendedCpuGhz": "4.4+ GHz single-thread",
+      "cpuSensitivity": "High",
+      "defaultPlayers": 24,
+      "maxRecommendedPlayers": 32,
+      "bandwidthPerPlayerKbps": 220,
+      "defaultPort": "27015 (TCP/UDP)",
+      "supportedHostSlugs": [
+        "dathost",
+        "gravelhost",
+        "sparkedhost",
+        "hostinger-game-panel",
+        "pingperfect",
+        "shockbyte",
+        "zap-hosting",
+        "nitrado",
+        "gportal"
+      ],
+      "summary": "Team Fortress 2's 64-bit Source Engine server runs at a crisp 66-tick rate on just 2–4 GB RAM for 24–32 player community pubs, Mann vs. Machine (MvM), or competitive ETF2L/RGL scrims — making low-latency routing, FastDL, and Sourcemod support the deciding factors.",
+      "pitfalls": [
+        "Custom community maps (Jump, Surf, Trade, Freak Fortress 2) crawl at 50 KB/s without an HTTP FastDL mirror — pick a host with bundled FastDL web space or configure S3/Cloudflare R2.",
+        "Source Engine runs its main game tick on one CPU thread; 32-player chaotic servers (x100, Class Wars, or 100-player modded lobbies) drop server FPS on congested legacy Xeons.",
+        "Always register a Steam Game Server Login Token (GSLT) and keep MetaMod/Sourcemod updated after Valve's 64-bit TF2 patches to avoid instant startup crashes."
+      ]
+    }
+  ]
+}
