@@ -10,8 +10,8 @@
     "./mcp": "./src/mcp.js"
   },
   "bin": {
-    "gamehostchart-mcp": "./bin/cli.js",
-    "gamehostchart": "./bin/cli.js"
+    "gamehostchart-mcp": "bin/cli.js",
+    "gamehostchart": "bin/cli.js"
   },
   "files": [
     "bin",
@@ -38,7 +38,7 @@
   "homepage": "https://gamehostchart.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/usoftglobal/gamehostchart-mcp.git"
+    "url": "git+https://github.com/usoftglobal/gamehostchart-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/usoftglobal/gamehostchart-mcp/issues"
