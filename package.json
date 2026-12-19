@@ -1,7 +1,7 @@
 {
   "name": "gamehostchart-mcp",
-  "version": "1.0.0",
-  "description": "Open-source CLI & MCP server for GameHostChart — multiplayer game server RAM sizing (Minecraft, Palworld, Valheim, Rust, Terraria, Satisfactory + 34 more) and monthly/annual host pricing comparison across 12 managed game hosts.",
+  "version": "1.0.1",
+  "description": "Open-source CLI & MCP server for GameHostChart \u2014 multiplayer game server RAM sizing (Minecraft, Palworld, Valheim, Rust, Terraria, Satisfactory + 34 more) and monthly/annual host pricing comparison across 12 managed game hosts.",
   "license": "MIT",
   "type": "module",
   "main": "./src/engine.js",
@@ -54,5 +54,6 @@
     "test": "node --test",
     "start": "node ./bin/cli.js mcp",
     "cli": "node ./bin/cli.js"
-  }
+  },
+  "mcpName": "io.github.usoftglobal/gamehostchart-mcp"
 }

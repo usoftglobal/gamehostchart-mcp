@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "io.github.usoftglobal/gamehostchart-mcp",
-  "description": "Multiplayer game server RAM sizing (Minecraft, Palworld, Valheim, Rust, Terraria, Satisfactory + 34 more) and monthly/annual host TCO comparison across 12 managed game hosts.",
-  "version": "1.0.0",
+  "description": "Size multiplayer game server RAM and compare hosting costs across 40 games and 12 providers.",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/usoftglobal/gamehostchart-mcp",
     "source": "github"
@@ -12,7 +12,7 @@
     {
       "registryType": "npm",
       "identifier": "gamehostchart-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": {
         "type": "stdio"
       }
